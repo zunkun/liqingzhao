@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漱玉其人 · 李清照人物专题知识库</title>
+<script type="text/javascript">
+  window._TMapSecurityConfig = {
+    serviceHost: 'http://127.0.0.1:__WB_HTTP_PORT__/_TMapService/_wbt/__WB_TMAP_SECRET__'
+  };
+</script>
+<script src="https://map.qq.com/api/gljs?v=1.exp"></script>
+<style>
+  :root{
+    --bg:#eef1ee; --paper:#fafcf9; --ink:#22313c; --muted:#63717b;
+    --accent:#2f5568; --accent-deep:#24434f; --jade:#45705f; --gold:#a07d2c;
+    --cinnabar:#9d3b2f; --line:rgba(47,85,104,.16);
+    --shadow:0 12px 36px rgba(36,67,79,.10);
+    --chip:#e7edea; --soft:#eef3f0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",SimSun,serif;line-height:1.85}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  .wrap{max-width:1180px;margin:auto;padding:0 26px}
+  header{position:sticky;top:0;z-index:50;background:rgba(238,241,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:18px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.08em}
+  .seal{width:34px;height:34px;border-radius:6px;background:var(--accent);color:#f4f8f5;display:grid;place-items:center;font-size:14px;box-shadow:0 4px 12px rgba(47,85,104,.28)}
+  .navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .navlinks a:hover{color:var(--accent)}
+  .hero{position:relative;overflow:hidden;padding:84px 0 70px;border-bottom:1px solid var(--line)}
+  .hero:before{content:"漱";position:absolute;right:3%;top:-40px;font-size:360px;color:rgba(47,85,104,.05);font-weight:700;line-height:1;pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;position:relative}
+  .eyebrow{color:var(--accent);letter-spacing:.22em;font-size:13px;margin-bottom:18px}
+  h1{font-size:clamp(48px,8vw,92px);margin:0;line-height:1.05;letter-spacing:.06em;font-weight:700}
+  .hero .sub{font-size:20px;color:var(--muted);margin:18px 0 22px;letter-spacing:.06em}
+  .hero blockquote{margin:0;padding:18px 22px;border-left:3px solid var(--accent);background:var(--paper);font-size:15px;color:#39434c}
+  .hero blockquote small{display:block;margin-top:8px;color:var(--muted);font-size:12px}
+  .cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:10px 20px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:#f4f8f5;font-size:14px;cursor:pointer;transition:.2s}
+  .btn:hover{background:var(--accent-deep)}
+  .btn.ghost{background:transparent;color:var(--accent)}
+  .btn.ghost:hover{background:rgba(47,85,104,.08)}
+  .hero-stats{display:flex;gap:0;margin-top:26px;border:1px solid var(--line);border-radius:10px;background:var(--paper);overflow:hidden;flex-wrap:wrap}
+  .hstat{flex:1;min-width:120px;padding:14px 10px;text-align:center;border-right:1px solid var(--line)}
+  .hstat:last-child{border-right:none}
+  .hstat b{display:block;font-size:22px;color:var(--accent)}
+  .hstat span{font-size:12px;color:var(--muted)}
+  .portrait{width:100%;aspect-ratio:3/4;background:linear-gradient(155deg,#e3ebe6,#f7faf6);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);display:grid;place-items:center;position:relative;overflow:hidden}
+  .portrait:after{content:"";position:absolute;inset:14px;border:1px solid rgba(47,85,104,.25);border-radius:4px;pointer-events:none}
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;border-radius:8px}
+  .portrait .caption{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:12px;color:#f4f8f5;letter-spacing:.08em;padding:26px 10px 10px;background:linear-gradient(180deg,rgba(34,49,60,0) 0%,rgba(34,49,60,.72) 80%)}
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+  .sec-head h2{font-size:30px;margin:0;letter-spacing:.06em}
+  .sec-head h2 span{color:var(--accent);font-size:15px;margin-left:12px;letter-spacing:.12em}
+  .sec-head p{margin:0;color:var(--muted);font-size:14px;max-width:640px}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px;box-shadow:0 6px 20px rgba(36,67,79,.05)}
+  .card h3{margin:0 0 12px;font-size:18px}
+  .card p{margin:0 0 10px;color:#39434c;font-size:14.5px}
+  .card ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:#39434c}
+  .kv{display:grid;grid-template-columns:88px 1fr;gap:10px 16px;font-size:14px}
+  .kv dt{color:var(--muted)}
+  .kv dd{margin:0}
+  .chip{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--chip);color:#3c5463;font-size:11px;margin:2px 5px 2px 0;border:1px solid rgba(47,85,104,.16)}
+  .chip.a{background:#e3edea;color:#31604e;border-color:rgba(69,112,95,.3)}
+  .chip.b{background:#e5ebf2;color:#37537a;border-color:rgba(55,83,122,.26)}
+  .chip.c{background:#f2ecd9;color:#7c6420;border-color:rgba(160,125,44,.3)}
+  .chip.d{background:#f1e5e0;color:#8a4a3a;border-color:rgba(157,59,47,.26)}
+  .timeline{display:flex;gap:16px;overflow-x:auto;padding:10px 2px 20px;scroll-snap-type:x mandatory}
+  .year-card{min-width:262px;max-width:262px;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:18px;scroll-snap-align:start}
+  .year-card .yr{font-size:20px;color:var(--accent);font-weight:700}
+  .year-card .tag{display:inline-block;font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:6px 0}
+  .year-card p{font-size:13.5px;margin:8px 0;color:#39434c}
+  .filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;align-items:center}
+  .filter button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 15px;border-radius:999px;cursor:pointer;font-size:13px}
+  .filter button.active{background:var(--accent);border-color:var(--accent);color:#f4f8f5}
+  .filter .flabel{font-size:12px;color:var(--muted);margin-right:2px;letter-spacing:.1em}
+  .poem-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(286px,1fr));gap:16px}
+  .poem{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px;cursor:pointer;transition:.18s;position:relative;overflow:hidden}
+  .poem:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(47,85,104,.4)}
+  .poem h3{margin:0 0 6px;font-size:17px}
+  .poem .meta{font-size:12px;color:var(--muted);margin-bottom:12px}
+  .poem .excerpt{font-size:13.5px;color:#39434c;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .poem .badge{position:absolute;right:14px;top:14px;font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px;background:var(--soft)}
+  .stat-bars{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px}
+  .stat-bars h3{margin:0 0 4px;font-size:17px}
+  .stat-bars .hint{font-size:12px;color:var(--muted);margin:0 0 12px}
+  .hbar{display:grid;grid-template-columns:64px 1fr 84px;gap:10px;align-items:center;font-size:13px;margin:7px 0;border-radius:6px;padding:2px 6px}
+  .hbar.active{background:#f6efdd;box-shadow:inset 0 0 0 1px #c9a75a}
+  .img-detail{margin-top:14px;border:1px solid var(--line);border-radius:10px;background:#fbfcfa;padding:16px 18px}
+  .img-detail h4{margin:0 0 10px;color:#2f5568;font-size:17px}
+  .img-detail h4 small{font-weight:400;color:#63717b;font-size:12.5px;margin-left:6px}
+  .sub-row{margin:0 0 12px;line-height:2.1;font-size:13.5px}
+  .sub-t{display:inline-block;color:#8a6a24;font-weight:700;margin-right:8px}
+  .sub-chip{display:inline-block;background:#f3ecd9;border:1px solid #e0d0a5;border-radius:999px;padding:2px 12px;margin:3px 6px 3px 0;color:#5c4a1e}
+  .sub-chip a{color:#2f5568;cursor:pointer}
+  .sub-chip a:hover{color:#a04a3a;text-decoration:underline}
+  .img-row{display:grid;grid-template-columns:auto auto auto 1fr;gap:8px 12px;align-items:baseline;padding:8px 0;border-top:1px dashed rgba(47,85,104,.18);font-size:14px}
+  .img-row a{color:#2f5568;font-weight:700;text-decoration:none;cursor:pointer}
+  .img-row a:hover{color:#a04a3a;text-decoration:underline}
+  .img-row a:hover{color:#a04a3a}
+  .img-row .n{color:#8a6a24;font-weight:700;font-size:13px}
+  .img-row .itf{font-size:11.5px;color:#fafcf9;background:#5e7a8a;border-radius:4px;padding:1px 6px}
+  .img-row em{font-style:normal;color:#4a5862;line-height:1.9;grid-column:4}
+  .hbar .tr{height:12px;border-radius:6px;background:rgba(47,85,104,.10);overflow:hidden}
+  .hbar .tr i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#45705f,#2f5568)}
+  .hbar .v{color:var(--muted);font-size:12px;text-align:right}
+  .comp-row{display:grid;grid-template-columns:120px 1fr 150px;gap:10px;align-items:center;font-size:13px;margin:8px 0;border-radius:6px;padding:2px 6px}
+  .comp-row[data-key],.comp-row[data-cp]{cursor:pointer}
+  .comp-row.active{background:#f6efdd;box-shadow:inset 0 0 0 1px #c9a75a}
+  .stats-detail{margin-top:16px;border:1px solid var(--line);border-radius:10px;background:#fbfcfa;padding:16px 18px}
+  .stats-detail h4{margin:0 0 8px;color:#2f5568;font-size:17px}
+  .stats-detail h4 small{font-weight:400;color:#63717b;font-size:12.5px;margin-left:6px}
+  .stats-detail .why{color:#5c4a1e;background:#f6efdd;border:1px solid #e0d0a5;border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.8;margin-bottom:10px}
+  .stats-detail .chip-list{line-height:2.4}
+  .stats-detail .chip-list span{background:#eef2ef;border:1px solid rgba(47,85,104,.18);border-radius:6px;padding:2px 10px;margin:3px 6px 3px 0;display:inline-block;font-size:13.5px;color:#2f4450}
+  .stats-detail .chip-list a{color:#2f5568;font-weight:600;cursor:pointer}
+  .stats-detail .chip-list a:hover{color:#a04a3a;text-decoration:underline}
+  .stats-detail .extra-note{color:#8a4a3a;font-size:12.5px;line-height:1.9;margin-top:6px}
+  .comp-row .tr{height:14px;border-radius:7px;background:rgba(47,85,104,.10);overflow:hidden}
+  .comp-row .tr i{display:block;height:100%}
+  .modal-mask{position:fixed;inset:0;background:rgba(23,36,44,.55);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal-mask.show{display:flex}
+  .modal{background:var(--paper);border-radius:12px;max-width:780px;width:100%;max-height:88vh;overflow:auto;padding:30px;box-shadow:0 24px 70px rgba(0,0,0,.3)}
+  .modal h3{margin:0 0 8px;font-size:24px}
+  .modal .verse{white-space:pre-line;font-size:16.5px;line-height:2.05;padding:18px 20px;background:var(--soft);border-radius:8px;margin:16px 0}
+  .modal .label{font-size:12px;color:var(--accent);letter-spacing:.14em;margin-top:18px}
+  .modal .close{float:right;border:none;background:var(--chip);border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:18px;color:var(--muted)}
+  .choice-list{margin-top:8px}
+  .choice-row{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:8px;margin:8px 0;cursor:pointer;transition:.15s;background:var(--soft)}
+  .choice-row:hover{border-color:#2f5568;background:#eef2ef;transform:translateX(3px);box-shadow:0 3px 10px rgba(47,85,104,.12)}
+  .choice-row b{font-size:15.5px;color:#2f5568;white-space:nowrap}
+  .choice-row span{font-size:12.5px;color:var(--muted);flex:1}
+  .choice-row i{font-style:normal;font-weight:700;font-size:12.5px;color:#a07d2c;white-space:nowrap}
+  .city{cursor:pointer;transition:.18s}
+  .city.active{border-color:#a07d2c;background:#f9f5ea;box-shadow:0 4px 14px rgba(160,125,44,.18)}
+  .btn-play{font-family:inherit;font-size:14px;padding:9px 22px;border-radius:999px;border:1px solid #a07d2c;background:#a07d2c;color:#fafcf9;cursor:pointer;letter-spacing:.06em;transition:.18s}
+  .btn-play:hover{background:#8a6a24;transform:translateY(-1px);box-shadow:0 4px 12px rgba(160,125,44,.3)}
+  .map-layout{display:grid;grid-template-columns:1.45fr .55fr;gap:18px}
+  #map{width:100%;height:540px;border:1px solid var(--line);border-radius:10px;background:#e6ebe7}
+  .city-list{display:flex;flex-direction:column;gap:10px;max-height:540px;overflow:auto}
+  .city{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:14px 16px;cursor:pointer}
+  .city:hover{border-color:var(--accent)}
+  .city b{font-size:15px}
+  .city .era{font-size:11px;color:var(--accent);float:right}
+  .city p{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+  .map-fallback{padding:26px;color:var(--muted);font-size:14px;display:none}
+  /* 地图弹窗：用 TMap.DOMOverlay 自定义覆盖物实现（官方 FAQ：InfoWindow 无法彻底自定义/换行，推荐 DOMOverlay） */
+  .map-tip{position:absolute;background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(20,40,55,.28);padding:16px 20px 15px;width:340px;max-width:78vw;font-family:Songti SC,SimSun,serif;color:#22313c;word-break:break-word;overflow-wrap:anywhere;white-space:normal;z-index:600;cursor:default}
+  .map-tip::after{content:'';position:absolute;left:50%;bottom:-8px;width:16px;height:16px;background:#fff;transform:translateX(-50%) rotate(45deg);border-radius:3px;box-shadow:4px 4px 8px rgba(20,40,55,.08)}
+  .map-tip h4{margin:0 26px 6px 0;font-size:15.5px;color:#2f5568;letter-spacing:.02em}
+  .map-tip .tip-sub{font-size:12px;color:#a07d2c;margin:0 0 8px;padding-bottom:7px;border-bottom:1px dashed #e3dcc9}
+  .map-tip .tip-note{font-size:12px;color:#63717b;line-height:1.75;margin:8px 0 0}
+  .map-tip .tip-close{position:absolute;top:8px;right:8px;width:24px;height:24px;border:none;background:transparent;color:#9aa7b0;font-size:17px;line-height:24px;text-align:center;cursor:pointer;border-radius:50%;font-family:system-ui,sans-serif}
+  .map-tip .tip-close:hover{background:#eef1f3;color:#4b5c68}
+
+  .emotion-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .chart{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px}
+  .chart h3{margin:0 0 6px;font-size:17px}
+  .chart .hint{font-size:12px;color:var(--muted);margin:0 0 8px}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .tip{position:fixed;z-index:120;display:none;background:#22313c;color:#f4f8f5;padding:9px 12px;border-radius:6px;font-size:12px;pointer-events:none;max-width:260px;line-height:1.6}
+  .source-table{width:100%;border-collapse:collapse;font-size:13.5px}
+  .source-table th,.source-table td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:left;vertical-align:top}
+  .source-table th{color:var(--muted);font-weight:normal;font-size:12px;letter-spacing:.08em}
+  .source-table a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(160,125,44,.35)}
+  .source-table a:hover{color:#8a6a24;border-bottom-color:#8a6a24}
+  .dispute{border-left:3px solid var(--gold)}
+  .dispute h3{color:#7c6420}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+  .mini{font-size:13px;color:#39434c}
+  .mini b{color:var(--ink)}
+  .collate{border-left:3px solid var(--cinnabar)}
+  .collate h3{color:#8a4a3a}
+  footer{padding:34px 0 60px;color:var(--muted);font-size:12.5px}
+  footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(160,125,44,.35)}
+  footer a:hover{color:#8a6a24;border-bottom-color:#8a6a24}
+
+  /* —— 字号整体放大（覆盖上表） —— */
+  body{font-size:17px;line-height:1.95}
+  .nav{height:70px}
+  .brand{font-size:18px}
+  .navlinks{font-size:15.5px;gap:22px}
+  .eyebrow{font-size:14.5px}
+  .hero .sub{font-size:23px}
+  .hero blockquote{font-size:17px}
+  .hero blockquote small{font-size:13.5px}
+  .hstat b{font-size:26px}
+  .hstat span{font-size:13.5px}
+  .sec-head h2{font-size:34px}
+  .sec-head h2 span{font-size:17px}
+  .sec-head p{font-size:16px}
+  .card h3{font-size:21px}
+  .card p{font-size:16.5px}
+  .card ul{font-size:16px}
+  .card li{margin:4px 0}
+  .kv{font-size:16px;grid-template-columns:96px 1fr;gap:11px 16px}
+  .chip{font-size:12.5px;padding:3px 10px}
+  .year-card{min-width:280px;max-width:280px}
+  .year-card .yr{font-size:24px}
+  .year-card .tag{font-size:12.5px}
+  .year-card p{font-size:15.5px}
+  .filter button{font-size:15px;padding:8px 17px}
+  .filter .flabel{font-size:13.5px}
+  .poem{padding:22px}
+  .poem h3{font-size:20px}
+  .poem .meta{font-size:13.5px}
+  .poem .excerpt{font-size:16px}
+  .poem .badge{font-size:11.5px}
+  .stat-bars h3{font-size:20px}
+  .stat-bars .hint{font-size:13.5px}
+  .hbar{font-size:15.5px;grid-template-columns:72px 1fr 112px;margin:9px 0}
+  .hbar .v{font-size:13.5px}
+  .hbar .tr{height:14px}
+  .comp-row{font-size:15.5px;grid-template-columns:136px 1fr 172px;margin:9px 0}
+  .comp-row .tr{height:16px}
+  .modal h3{font-size:28px}
+  .modal .verse{font-size:19px;line-height:2.15}
+  .modal .label{font-size:13.5px}
+  .modal p{font-size:16.5px}
+  .city b{font-size:17px}
+  .city .era{font-size:12.5px}
+  .city p{font-size:14.5px}
+  .chart h3{font-size:20px}
+  .chart .hint{font-size:13.5px}
+  .source-table{font-size:15.5px}
+  .source-table th{font-size:13px}
+  .source-table td{padding:12px 10px}
+  .mini{font-size:15px}
+  .two-col{gap:18px}
+  footer{font-size:14px}
+  .tip{font-size:13.5px}
+  @media(max-width:900px){ .sec-head h2{font-size:28px} }
+  @media(max-width:900px){
+    .hero-grid,.map-layout,.emotion-grid,.g2,.g3,.two-col{grid-template-columns:1fr}
+    .portrait{max-width:320px;margin:0 auto}
+    .navlinks{display:none}
+    #map{height:420px}
+  }
+
+  /* —— H5 移动端适配 —— */
+  @media(max-width:768px){
+    .wrap{padding:0 16px}
+    header{position:sticky}
+    .nav{height:56px;gap:10px}
+    .brand{font-size:16px;gap:9px;white-space:nowrap;flex-shrink:0}
+    .seal{width:30px;height:30px;font-size:13px}
+    .navlinks{display:flex;flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;gap:16px;font-size:13.5px;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+    .navlinks::-webkit-scrollbar{display:none}
+    .hero{padding:52px 0 44px}
+    .hero:before{font-size:210px;top:-24px;right:-10%}
+    .hero .sub{font-size:18px;margin:14px 0 16px}
+    .hero blockquote{font-size:15px;padding:14px 16px}
+    .hero blockquote small{font-size:12px}
+    .hstat{min-width:96px;padding:12px 6px}
+    .hstat b{font-size:21px}
+    .hstat span{font-size:12px}
+    .btn{padding:9px 16px;font-size:13.5px}
+    section{padding:48px 0}
+    .sec-head{gap:14px;margin-bottom:24px}
+    .sec-head h2{font-size:26px}
+    .sec-head h2 span{display:block;margin:6px 0 0;font-size:14px}
+    .sec-head p{font-size:14px}
+    .card{padding:18px 16px}
+    .card h3{font-size:18px}
+    .card p,.card ul{font-size:15px}
+    .kv{grid-template-columns:84px 1fr;font-size:14.5px}
+    .chip{font-size:11.5px;padding:2px 9px}
+    .timeline{gap:12px;padding-bottom:16px}
+    .year-card{min-width:236px;max-width:236px;padding:15px}
+    .year-card .yr{font-size:20px}
+    .year-card p{font-size:13.5px}
+    .filter{gap:7px}
+    .filter button{font-size:13.5px;padding:6px 13px}
+    .filter .flabel{font-size:12px;width:100%}
+    .poem{padding:16px}
+    .poem h3{font-size:17px}
+    .poem .excerpt{font-size:14px}
+    .stat-bars{padding:16px 14px}
+    .stat-bars h3{font-size:17px}
+    .hbar{font-size:13.5px;grid-template-columns:56px 1fr 100px;gap:8px;margin:8px 0}
+    .hbar .tr{height:12px}
+    .hbar .v{font-size:11.5px;white-space:nowrap}
+    .comp-row{font-size:13.5px;grid-template-columns:100px 1fr 104px;gap:8px;margin:8px 0}
+    .comp-row .v{white-space:nowrap}
+    .comp-row .tr{height:14px}
+    .img-detail{padding:14px 12px}
+    .img-detail h4{font-size:15.5px}
+    .img-row{grid-template-columns:auto auto auto 1fr;gap:6px 10px;font-size:13px}
+    .img-row em{grid-column:1/-1;line-height:1.8}
+    .stats-detail{padding:14px 12px}
+    .stats-detail h4{font-size:15.5px}
+    .stats-detail .why{font-size:12.5px}
+    .stats-detail .chip-list span{font-size:12.5px}
+    .sub-row{font-size:12.5px}
+    .sub-chip{padding:2px 10px;font-size:12px}
+    .modal-mask{padding:12px}
+    .modal{padding:20px 16px;max-height:88vh;max-height:88dvh;border-radius:10px}
+    .modal h3{font-size:21px;padding-right:36px}
+    .modal .verse{font-size:16.5px;line-height:2;padding:14px 14px}
+    .modal p{font-size:15px}
+    .modal .close{width:34px;height:34px;font-size:19px}
+    #map{height:380px}
+    .city-list{max-height:none}
+    .city{padding:12px 14px}
+    .city b{font-size:15px}
+    .city p{font-size:13px}
+    .btn-play{font-size:13px;padding:8px 18px}
+    #space .btn-play + span{display:block;margin:8px 0 0;font-size:12px}
+    .map-tip{width:300px;max-width:calc(100vw - 40px);padding:13px 15px 12px}
+    .map-tip h4{font-size:14.5px}
+    .chart{padding:14px 12px}
+    .chart h3{font-size:16.5px}
+    .source-table{font-size:13px}
+    .source-table th{font-size:11.5px}
+    .source-table th,.source-table td{padding:9px 8px;word-break:break-word}
+    .mini{font-size:13.5px}
+    .two-col{gap:12px}
+    footer{font-size:12.5px;padding:28px 0 44px}
+  }
+
+  /* —— 小屏手机（≤480px）进一步收紧 —— */
+  @media(max-width:480px){
+    h1{letter-spacing:.03em}
+    .hero:before{font-size:150px}
+    .eyebrow{font-size:12.5px;letter-spacing:.14em}
+    .sec-head h2{font-size:23px}
+    .sec-head h2 span{font-size:13px}
+    .hstat{min-width:calc(50% - 1px)}
+    .hstat:nth-child(odd){border-right:1px solid var(--line)}
+    .year-card{min-width:216px;max-width:216px;padding:13px}
+    .year-card .yr{font-size:18px}
+    .year-card p{font-size:13px}
+    .brand span:not(.seal){display:none}
+    .navlinks{gap:12px;font-size:12.5px}
+    .hbar{grid-template-columns:50px 1fr 92px;font-size:12px}
+    .hbar .v{font-size:11px}
+    .comp-row{grid-template-columns:88px 1fr 84px;font-size:12.5px}
+    .poem-grid{grid-template-columns:1fr}
+    #map{height:330px}
+    .modal .verse{font-size:15.5px}
+    .map-tip{width:260px;max-width:calc(100vw - 32px)}
+    .filter button{font-size:12.5px;padding:5px 11px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="seal">易安</span><span>漱玉其人</span></div>
+    <nav class="navlinks">
+      <a href="#profile">人物总览</a><a href="#timeline">生平时间轴</a><a href="#stats">数据总览</a><a href="#poems">作品研读</a>
+      <a href="#space">诗词时空</a><a href="#emotion">情感地图</a><a href="#sources">文献征信</a><a href="#collation">对校记</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">基于《漱玉词》四印斋本与王仲闻《李清照集校注》的人物专题知识库</div>
+      <h1>李清照</h1>
+      <div class="sub">号易安居士 · 齐州济南人 · 两宋之交</div>
+      <blockquote>
+        “妻王氏，拱辰孙女，亦善文。女清照，诗文尤有称于时，嫁赵挺之之子明诚，自号‘易安居士’。”
+        <small>——《宋史》卷四百四十四·李格非传【S1，正史】</small>
+      </blockquote>
+      <div class="cta">
+        <a class="btn" href="#poems">进入作品研读</a>
+        <a class="btn ghost" href="#stats">先看数据总览</a>
+        <a class="btn ghost" href="#sources">文献征信</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b>88+1</b><span>校注收词·佚词</span></div>
+        <div class="hstat"><b>33</b><span>易安诗（含残句）</span></div>
+        <div class="hstat"><b>9</b><span>易安文（正集8·补遗1）</span></div>
+        <div class="hstat"><b>23</b><span>《乐府雅词》录词</span></div>
+      </div>
+    </div>
+    <div class="portrait" aria-label="清·崔错绘李清照像">
+      <img src="images/李清照像_崔错_故宫.jpg" alt="清·崔错绘李清照像（绢本设色，北京故宫博物院藏）">
+      <div class="caption">清 · 崔错《李清照像》轴 · 北京故宫博物院藏</div>
+    </div>
+  </div>
+</div>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>人物总览<span>她不只是一个“婉约词人”标签</span></h2></div>
+      <p>每条事实附来源编号。A＝正史/本人自述，B＝宋人记载/权威校本，C＝后世辑刻，D＝学界推算待核。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>身份档案</h3>
+        <dl class="kv">
+          <dt>姓名</dt><dd>李清照 <span class="chip a">S1</span></dd>
+          <dt>号</dt><dd>易安居士 <span class="chip a">S1·S2</span></dd>
+          <dt>籍贯</dt><dd>齐州济南；属县章丘说为主流，历城说并存 <span class="chip a">S1</span> <span class="chip d">D 辨析</span></dd>
+          <dt>生卒</dt><dd>约1084—约1155（卒年另有约1151/“七十馀”说；生年另有1081、1083两说） <span class="chip d">S8·S13 推算</span> <span class="chip b">S16 异说</span></dd>
+          <dt>父</dt><dd>李格非，字文叔，以文章受知于苏轼，著《洛阳名园记》 <span class="chip a">S1</span></dd>
+          <dt>母</dt><dd>王氏，王拱辰孙女，亦善文 <span class="chip a">S1</span></dd>
+          <dt>夫</dt><dd>赵明诚，字德甫（德父/德夫，三字通用），著《金石录》 <span class="chip a">S1·S2</span></dd>
+          <dt>身份</dt><dd>词人、诗文作者、金石校勘参与者、词论与《打马图经》作者 <span class="chip b">S2·S4·S13</span></dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>六个分析维度</h3>
+        <ul id="analysis-list"></ul>
+      </div>
+    </div>
+    <div class="grid g3" style="margin-top:18px">
+      <div class="card"><h3>学问底色</h3><p>归来堂赌书、“某书某卷第几叶第几行”，以藏书、碑刻、校勘为生活中心，而非单纯闺阁抒情。【S2】</p></div>
+      <div class="card"><h3>理论锋芒</h3><p>《词论》历评柳永至黄庭坚十余家，提出“词别是一家”；胡仔讥其“未公”，反证其论断的冲击性。【S4】</p></div>
+      <div class="card"><h3>南渡转轴</h3><p>靖康兵火与赵明诚之死，使“绿肥红瘦”的敏感转为“物是人非事事休”的沉痛；“愁损北人”直接把亡国之痛写进芭蕉雨。【S2·S13】</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>生平时间轴<span>从归赵氏到作《金石录后序》</span></h2></div>
+      <p>横向滚动查看。生卒年与争议条目均以推定性表述呈现，【】内为主要依据。</p>
+    </div>
+    <div class="timeline" id="timeline-list"></div>
+  </div>
+</section>
+
+<section id="stats">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>数据总览<span>全部统计出自校注本文本实测</span></h2></div>
+      <p>底本：王仲闻《李清照集校注》（电子文本见<a href="https://ctext.org/wiki.pl?if=gb&chapter=242993" target="_blank" rel="noopener">中国哲学书电子化计划</a>）＋《漱玉词》四印斋本。意象统计为正集 45 篇词（43 首＋残句 2 则）文本实测，可复核。</p>
+    </div>
+    <div class="grid g3">
+      <div class="stat-bars">
+        <h3>词：分五类收载</h3>
+        <p class="hint">共收词 88 首、佚词 1，残句 13 则。存词“四十余首”通说即指正集 43 首。【S13】</p>
+        <div id="ci-comp"></div>
+      </div>
+      <div class="stat-bars">
+        <h3>诗与文：篇目构成</h3>
+        <p class="hint">诗 33 篇（含帖子词与残句）；文正集 8 篇＋补遗 1 篇；另附《打马图经》例论 13 条。</p>
+        <div id="shi-comp"></div>
+      </div>
+      <div class="stat-bars">
+        <h3>高频词牌（正集）</h3>
+        <p class="hint">《乐府雅词》一系存词 23 首，是正集文字最可靠的来源。【S3】</p>
+        <div id="cipai-comp"></div>
+      </div>
+    </div>
+    <div id="stats-detail"></div>
+    <div class="stat-bars" style="margin-top:18px">
+      <h3>意象频次：正集词实测</h3>
+      <p class="hint">统计“该字（词）出现于多少首词”，以及全文出现总次数。数字按《李清照集校注》正集 45 篇正文实测。<b style="color:#8a6a24">点击任意意象条 ↓ 可下钻查看细类与出处篇目</b>（篇目基于本页收录 24 篇全文，点击篇名打开原文）。</p>
+      <div id="imagery-bars"></div>
+      <div id="imagery-detail"></div>
+    </div>
+  </div>
+</section>
+
+<section id="poems">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>作品研读<span>词 · 诗 · 文，以校注本为底本</span></h2></div>
+      <p>文本从王仲闻校注本录入，重要异文在弹窗中标注；“四印斋本明注不类/疑伪”与校注列存疑者不入选。词 15 · 诗 6 · 文 3，共 24 篇。</p>
+    </div>
+    <div class="filter" id="form-filter"></div>
+    <div class="filter" id="stage-filter"></div>
+    <div class="poem-grid" id="poem-grid"></div>
+  </div>
+</section>
+
+<section id="space">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>诗词时空<span>地理坐标 × 生平阶段</span></h2></div>
+      <p>地图使用腾讯地图合规服务，不嵌入任何密钥；金色虚线为<b>生平行踪轨迹</b>（章丘 → 汴京 → 青州 → 建康 → 乌江 → 临安 → 金华，示意路线非精确古道），点击城市查看相关作品。若地图服务不可用，右侧列表仍可浏览全部地点与作品。</p>
+    </div>
+    <div class="filter" id="era-filter" style="margin-bottom:0"></div>
+    <div style="margin:10px 0 14px"><button id="play-route" class="btn-play" onclick="playRoute()">▶ 播放一生行踪</button><span style="font-size:12.5px;color:#63717b;margin-left:12px">点击地图上的站点或右侧城市卡，可查看该站行程；播放时轨迹逐段生长、光点沿路线行进。</span></div>
+    <div class="map-layout">
+      <div>
+        <div id="map"></div>
+        <div class="map-fallback" id="map-fallback">地图服务暂未加载。请查看右侧“地点与作品”列表；本页不引用境外地图服务。</div>
+      </div>
+      <div class="city-list" id="city-list"></div>
+    </div>
+  </div>
+</section>
+
+<section id="emotion">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>情感地图<span>情绪强度 × 作品分布</span></h2></div>
+      <p>依据知识库中每篇作品的四维情感标注生成；数值为解释性标注，不是古籍原文数据，用于可视化与课堂讨论。</p>
+    </div>
+    <div class="emotion-grid">
+      <div class="chart">
+        <h3>情感轨迹：早年 → 晚年</h3>
+        <p class="hint">横轴为生平阶段，纵轴为该作“愁痛”强度；圆点大小表示家国维度。</p>
+        <svg id="emotion-line" viewBox="0 0 560 360" role="img" aria-label="情感轨迹图"></svg>
+      </div>
+      <div class="chart">
+        <h3>情感星图：四维均值</h3>
+        <p class="hint">闲适、相思、愁痛、家国四维的平均强度；悬停圆点查看作品。</p>
+        <svg id="emotion-radar" viewBox="0 0 560 360" role="img" aria-label="情感星图"></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>文献征信<span>有出处，也有存疑</span></h2></div>
+      <p>本区是“信实”要求的落点：正史、本人自述、宋人笔记、权威校本、后世考证分级列出；网传与争议不回避。</p>
+    </div>
+    <div class="card" style="overflow:auto">
+      <table class="source-table">
+        <thead><tr><th>编号</th><th>文献</th><th>层级</th><th>用途与备注</th></tr></thead>
+        <tbody id="source-rows"></tbody>
+      </table>
+    </div>
+    <div class="grid g2" style="margin-top:18px" id="dispute-cards"></div>
+    <div class="card" style="margin-top:18px;border-left:3px solid var(--accent)">
+      <h3>作品真伪边界</h3>
+      <p>《漱玉词》四印斋本自身已标出存疑词：《采桑子·晚来山阵风兼雨》注“词意肤浅不类易安手笔”；《浣溪沙·绣幕芙蓉一笑开》注“此尤不类”，明指朱淑真词意；《临江仙·玉瘦檀轻》注“此首亦疑有伪，似借前临江仙调抚拟为之者”。王仲闻校本更立“存疑 14 首、误题 29 首”专类（含《点绛唇·蹴罢秋千》《生查子·年年玉镜台》等）。这些作品不作为人格判断依据。【S3·S13】</p>
+      <p style="margin-top:10px">“济南二安”为后起并称，非宋代文献用语；生卒“1084—1155”为通行推算而非正史明文；《点绛唇·蹴罢秋千》虽流传极广，在校注本列存疑词，教学引用时应说明。</p>
+    </div>
+  </div>
+</section>
+
+<section id="collation">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>对校记<span>两个底本打架时，怎么办</span></h2></div>
+      <p>本项目同时使用《漱玉词》四印斋本与王仲闻《李清照集校注》（以《乐府雅词》系统为主要校勘来源）。本次重编实测发现并已修正的差异如下。</p>
+    </div>
+    <div class="grid g2" id="collate-cards"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>数据来源：《漱玉词》（清 · 四印斋重刊本）· 王仲闻《李清照集校注》（人民文学出版社；电子文本见<a href="https://ctext.org/wiki.pl?if=gb&chapter=242993" target="_blank" rel="noopener">中国哲学书电子化计划</a>）· <a href="https://cnkgraph.com/People/%E5%AE%8B/%E6%9D%8E%E6%B8%85%E7%85%A7/27794" target="_blank" rel="noopener">知识图谱网 · 李清照条目</a>（cnkgraph.com）。古籍文本存在讹脱异文，正式引用请据纸本或权威点校本复核，标【待核实】处尤须核对。</p>
+    <p>本站为教学与文化展示用途；地图服务遵循合规要求，仅使用腾讯地图且不暴露密钥。人物画像：清 · 崔错《李清照像》轴（绢本设色，纵 56.7×56.8 厘米，北京故宫博物院藏），图片来源 Wikimedia Commons（原件为清代古画，公有领域；本页用于教学展示并注明馆藏）。</p>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modal-mask">
+  <div class="modal" id="modal-body"></div>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const SRC = {
+  S1:{t:"《宋史》卷444·李格非传",l:"A"},S2:{t:"李清照《金石录后序》",l:"A"},
+  S3:{t:"《漱玉词》四印斋重刊本",l:"C"},S4:{t:"《苕溪渔隐丛话》后集卷33·词论",l:"B"},
+  S5:{t:"王灼《碧鸡漫志》卷二",l:"B"},S6:{t:"陈振孙《直斋书录解题》卷21",l:"B"},
+  S7:{t:"李心传《建炎以来系年要录》",l:"B"},S8:{t:"俞正燮《易安居士事辑》",l:"C"},
+  S9:{t:"《宋人轶事汇编》卷14",l:"C"},S10:{t:"《诗女史纂》卷11（即《诗女史》）",l:"C"},
+  S11:{t:"本项目申报材料",l:"C"},S12:{t:"《苕溪渔隐丛话》前集卷60",l:"B"},
+  S13:{t:"王仲闻《李清照集校注》（人民文学出版社）",l:"B"},
+  S14:{t:"现代研究：黄盛璋、黄墨谷、毕宝魁、艾朗诺《才女之累》等",l:"D"},
+  S15:{t:"洪迈《容斋四笔》卷五",l:"B"}
+};
+function chips(ids){return (ids||[]).map(id=>'<span class="chip '+(SRC[id]?SRC[id].l.toLowerCase():'c')+'">'+id+'</span>').join('');}
+
+const ANALYSIS=[
+  {t:"学问底色的女性文人",x:"《宋史》称其“诗文尤有称于时”，《金石录后序》自述强记、赌书、校勘，创作根植于家学、藏书与金石考据。",s:["S1","S2"]},
+  {t:"词学理论家",x:"《词论》历评名家，提出“词别是一家”；胡仔虽讥其“未公”，恰反证其论断在当时具有冲击性。",s:["S4"]},
+  {t:"南渡是人格转轴",x:"靖康后文物散佚、赵明诚病逝；“愁损北人，不惯起来听”“中州盛日”与“如今憔悴”，使个人哀乐连着时代兴亡。",s:["S2","S13"]},
+  {t:"咏史与豪气",x:"《乌江》二十字借项羽立人格标尺，《题八咏楼》“气压江城十四州”、《打马赋》“但愿相将过淮水”，皆非闺阁语汇。",s:["S10","S13"]},
+  {t:"并非单一柔弱",x:"《渔家傲》的鹏举想象、《晓梦》的游仙兴趣、《打马图序》的博弈自陈“予性专博”，显示其刚健、好胜、博杂的一面。",s:["S10","S13"]},
+  {t:"争议放在文献史中",x:"改嫁张汝舟之说宋人多载，清人辨诬，现代研究（黄盛璋、王仲闻、艾朗诺等）多倾向改嫁可信；应并列证据而非用网络段子替代文献。",s:["S5","S7","S8","S12","S14"]}
+];
+const TIMELINE=[
+  {y:"约1084",p:"早年",e:"生于齐州济南（属县章丘说为主流，历城说并存）。生年据“元符二年十八岁适赵明诚”推算，另有1081（胡适）、1083（毕宝魁）两说。",s:["S1","S8","S14"]},
+  {y:"约1099前后",p:"早年",e:"少女时代诗名渐起。《浯溪中兴颂诗和张文潜》和作流传，张文潜原作咏唐事而寓宋忧，时人以为出自少女手笔，惊为异事。",s:["S10","S13"]},
+  {y:"1101",p:"婚后汴京",e:"建中辛巳归赵氏，时明诚二十一岁，在太学。",s:["S2"]},
+  {y:"1101—1106",p:"婚后汴京",e:"每朔望明诚谒告归，质衣取半千钱，步入相国寺市碑文果实，相对展玩；崇宁间徐熙牡丹图求钱二十万而无力得，夫妇相向惋怅数日。",s:["S2"]},
+  {y:"1102",p:"婚后汴京",e:"崇宁元年定元祐党籍，父李格非以党籍罢。上赵挺之诗存“何况人间父子情”句；张掞序《洛阳名园记》载其事。校注按：黄庭坚诗中亦有此句，疑用成句或暗合。",s:["S1","S8","S13"]},
+  {y:"1107—1121前后",p:"青州屏居",e:"屏居乡里十年，归来堂起书库，烹茶赌书，“甘心老是乡矣”。",s:["S2"]},
+  {y:"1121—1126",p:"青州屏居",e:"明诚出仕“连守两郡”（莱州、淄州），竭俸入以事铅椠；《金石录》校勘题跋渐次完成。",s:["S2"]},
+  {y:"1127",p:"南渡流离",e:"靖康之变。青州故第十余屋书册什物，十二月金人陷青州，皆化为煨烬。",s:["S2"]},
+  {y:"1129",p:"南渡流离",e:"三月明诚罢建康守；五月被旨知湖州，独赴召，途中感疾，八月十八日卒于建康。约同年春夏，李清照途经乌江，传有《乌江》诗（通行系年，非定论）。",s:["S2","S14"]},
+  {y:"1130—1132",p:"南渡流离",e:"携残存文物辗转台州、温州、越州、衢州，赴杭；绍兴元年会稽钟氏舍五簏书画被盗，“所谓岿然独存者，乃十去其七八”。",s:["S2"]},
+  {y:"1132",p:"南渡流离",e:"改嫁张汝舟旋即离异之事，宋人多处记载；清人辨诬，现代研究多倾向可信（争议详见征信区）。",s:["S5","S7","S12","S14"]},
+  {y:"1133",p:"晚年",e:"绍兴癸丑五月，韩肖胄、胡松年使金。上诗云“欲将血泪寄山河，去洒东山一抔土”，自述“嫠家父祖生齐鲁”。",s:["S13"]},
+  {y:"1134",p:"晚年",e:"作《金石录后序》。文末署“绍兴二年”系传抄之误，洪迈《容斋四笔》亲见原稿记“时绍兴四年也，易安年五十二矣”，今多从之。冬金人南犯，赴金华。",s:["S2","S15"]},
+  {y:"约1135",p:"晚年",e:"金华侨居，作《武陵春》《题八咏楼》（“气压江城十四州”）；《打马赋》“但愿相将过淮水”亦作于前后。",s:["S13","S10"]},
+  {y:"约1151以后—约1155",p:"晚年",e:"卒年无定论：《渭南文集·夫人孙氏墓志铭》称“卒年七十馀”，《全宋文》系于绍兴二十一年（1151）以后；《历代人名大辞典》作约1151；另有绍兴二十五年前后（约1155）说。卒地与葬地均不可确考。",s:["S13","S16"]}
+];
+const WORKS=[
+  {id:"W1",t:"如梦令·常记溪亭日暮",form:"词",p:"早年",pl:"济南/未确指",yr:"早年",x:"常记溪亭日暮，沉醉不知归路。兴尽晚回舟，误入藕花深处。争渡，争渡，惊起一滩鸥鹭。",src:"校注正集；四印斋本；存于《乐府雅词》23 首系统",ex:"",th:["藕花","舟","鸥鹭","闲适"],e:{joy:.8,longing:.1,sorrow:.05,national:0},a:"以“常记”领起，把一次误入藕花深处的经历压缩成动作与声响；“争渡”的重复让画面从静态游赏突然转为惊动众鸟的生命爆点。早年词中的“愁”尚未成为重量，而是游兴的余波。"},
+  {id:"W2",t:"如梦令·昨夜雨疏风骤",form:"词",p:"早年",pl:"未确指",yr:"早年",x:"昨夜雨疏风骤，浓睡不消残酒。试问卷帘人，却道海棠依旧。知否，知否？应是绿肥红瘦。",src:"校注正集；四印斋本；《苕溪渔隐丛话》引“绿肥红瘦”句",ex:"",th:["海棠","风雨","酒","惜春"],e:{joy:.2,longing:.3,sorrow:.5,national:0},a:"问答之间完成一次审美判断：卷帘人只看见“依旧”，词人却由一夜风雨推知“绿肥红瘦”。惜春不是伤春口号，而是对植物形态与生命过程的精确观察。"},
+  {id:"W3",t:"一剪梅·红藕香残玉簟秋",form:"词",p:"婚后汴京",pl:"汴京/未确指",yr:"婚后不久",x:"红藕香残玉簟秋，轻解罗裳，独上兰舟。云中谁寄锦书来，雁字回时，月满西楼。\n花自飘零水自流，一种相思，两处闲愁。此情无计可消除，才下眉头，却上心头。",src:"校注正集；四印斋本",ex:"校注按：赵万里疑此词又见赵长卿《惜香乐府》，异文甚多，疑出长卿手订误入；《乐府雅词》本前段第五句原无“西”字，为后人所增。",th:["藕","兰舟","雁","锦书","相思"],e:{joy:.05,longing:.9,sorrow:.6,national:0},a:"“才下眉头，却上心头”把不可见的相思写成身体内部的移动。雁与锦书构成通信想象，而“花自飘零水自流”又把两人的离散放进自然界的流动秩序里。"},
+  {id:"W4",t:"醉花阴·薄雾浓云愁永昼",form:"词",p:"婚后汴京",pl:"未确指",yr:"婚后（重阳）",x:"薄雾浓云愁永昼，瑞脑销金兽。佳节又重阳，玉枕纱橱，半夜凉初透。\n东篱把酒黄昏后，有暗香盈袖。莫道不销魂，帘卷西风，人似黄花瘦。",src:"校注正集（以《乐府雅词》为底）；四印斋本；陆德夫评“三句绝佳”见《宋人轶事汇编》",ex:"校注正文“人似黄花瘦”；四印斋本正文作“人比”，注“别作似”。本页从校注本。",th:["黄花","酒","西风","重阳"],e:{joy:0,longing:.85,sorrow:.7,national:0},a:"“人似黄花瘦”把重阳菊的清瘦与人的形容并置，以“似”字作比而不作断语。宋人轶事载赵明诚杂入己作五十阕，陆德夫独赏此三句，可见当时已以“形神相映”为其佳处。"},
+  {id:"W5",t:"减字木兰花·卖花担上",form:"词",p:"婚后汴京",pl:"未确指",yr:"婚后",x:"卖花担上，买得一枝春欲放。泪染轻匀，犹带彤霞晓露痕。\n怕郎猜道，奴面不如花面好。云鬓斜簪，徒要教郎比并看。",src:"校注正集（据汲古阁未刻本《漱玉词》录入）",ex:"赵万里评“词意浅显，亦不似他作”；王仲闻按：以词意判断真伪恐不甚妥，仍作清照词，不列入存疑——真伪判断方法论的实例。",th:["春花","郎","闺趣"],e:{joy:.9,longing:.4,sorrow:.05,national:0},a:"“奴面不如花面好”与“徒要教郎比并看”是难得的婚后闺趣，语浅而情真。此首的收载过程本身展示了“以词意断真伪”的局限：风格判断不能替代文献判断。"},
+  {id:"W6",t:"凤凰台上忆吹箫·香冷金猊",form:"词",p:"青州屏居",pl:"青州/淄川",yr:"系年未确（南渡前）",x:"香冷金猊，被翻红浪，起来慵自梳头。任宝奁尘满，日上帘钩。生怕离怀别苦，多少事、欲说还休。新来瘦，非干病酒，不是悲秋。\n休休！这回去也，千万遍阳关，也则难留。念武陵人远，烟锁秦楼。惟有楼前流水，应念我、终日凝眸。凝眸处，从今又添，一段新愁。",src:"校注正集（以《乐府雅词》校）；四印斋本附大量“别作”",ex:"校注按：《乐府雅词》原作“起来人未梳头”“任宝奁闲掩”“生怕闲愁暗恨”“今年瘦”“明朝”“念武陵春晚，云锁重楼”“记取楼前绿水”“从今更数，几段新愁”；通行文字多从别本改定。",th:["慵梳头","帘","楼前流水","凝眸"],e:{joy:0,longing:.8,sorrow:.8,national:.05},a:"“非干病酒，不是悲秋”两句连续否认常规解释，把“瘦”的原因推回难以言说的离别本身；楼前流水成为唯一理解凝眸的见证者。异文之富说明此词传唱中经反复改订。"},
+  {id:"W7",t:"念奴娇·萧条庭院",form:"词",p:"青州屏居",pl:"未确指",yr:"系年未确（南渡前）",x:"萧条庭院，又斜风细雨、重门须闭。宠柳娇花寒食近，种种恼人天气。险韵诗成，扶头酒醒，别是闲滋味。征鸿过尽、万千心事难寄。\n楼上几日春寒，帘垂四面，玉阑干慵倚。被冷香消新梦觉，不许愁人不起。清露晨流，新桐初引，多少游春意。日高烟敛，更看今日晴未。",src:"校注正集；四印斋本调作《壶中天慢》",ex:"校注正文“清露晨流，新桐初引”，语本《世说新语》；四印斋本“晨流”作“晨梳”。",th:["宠柳娇花","险韵诗","征鸿","春寒"],e:{joy:.1,longing:.6,sorrow:.6,national:0},a:"“宠柳娇花”以 pet 之态写春柳春花之娇，炼字精警；“险韵诗成，扶头酒醒，别是闲滋味”把文人趣味与闲愁并置。结尾以问天气收束，把愁绪化进对晴日的期待，是易安体的典型收法。"},
+  {id:"W8",t:"临江仙·庭院深深深几许",form:"词",p:"南渡流离",pl:"建康",yr:"建炎年间（明诚知建康府时）",x:"序：欧阳公作《蝶恋花》，有“深深深几许”之语，予酷爱之。用其语作“庭院深深”数阕，其声即旧《临江仙》也。\n庭院深深深几许？云窗雾阁常扃。柳梢梅萼渐分明。春归秣陵树，人客建安城。\n感月吟风多少事，如今老去无成。谁怜憔悴更凋零。试灯无意思，踏雪没心情。",src:"校注正集；四印斋本",ex:"校注正文“人客建安城”，且疑从《词学丛书》本《乐府雅词》作“建安”为是；四印斋本作“人老建康城”。“秣陵”即建康（江宁）。",th:["庭院","柳梅","秣陵","老去无成"],e:{joy:0,longing:.3,sorrow:.8,national:.45},a:"序文自陈借欧阳修成句起调，是她“以文人身份自觉经营词体”的证据。“春归秣陵树”与“人客建安城”一句之内，空间与人事双重漂移；“试灯无意思，踏雪没心情”以节庆的反面写流寓之倦。"},
+  {id:"W9",t:"清平乐·年年雪里",form:"词",p:"南渡流离",pl:"未确指",yr:"系年未确（“今年海角天涯”当南渡后）",x:"年年雪里，常插梅花醉。挼尽梅花无好意，赢得满衣清泪。\n今年海角天涯，萧萧两鬓生华。看取晚来风势，故应难看梅花。",src:"校注正集；四印斋本",ex:"",th:["梅花","雪","两鬓生华","天涯"],e:{joy:0,longing:.35,sorrow:.7,national:.3},a:"上片忆雪里插梅之乐，下片“今年海角天涯”陡转，一首词内压缩了三个时间层。梅是她一生的意象线索：早年赏梅、婚后对梅、晚年“难看梅花”，此首可作其咏梅词序列的纲领。"},
+  {id:"W10",t:"孤雁儿·藤床纸帐朝眠起",form:"词",p:"南渡流离",pl:"建康",yr:"建炎三年明诚卒后",x:"序：世人作梅词，下笔便俗。予试作一篇，乃知前言不妄耳。\n藤床纸帐朝眠起，说不尽无佳思。沉香断续玉炉寒，伴我情怀如水。笛声三弄，梅心惊破，多少春情意。\n小风疏雨萧萧地，又催下千行泪。吹箫人去玉楼空，肠断与谁同倚。一枝折得，人间天上，没个人堪寄。",src:"校注正集；四印斋本调作《御街行》",ex:"校注正文“没个人堪寄”；四印斋本作“没个堪倚”。",th:["梅","笛声三弄","吹箫人去","折梅寄远"],e:{joy:0,longing:.5,sorrow:.95,national:.1},a:"序文先立“世人梅词皆俗”的判断，再以一阕自证——好胜与自许与《词论》一脉相承。末句用陆凯折梅寄远典，却反用为“没个人堪寄”：梅花仍在，收花之人已亡，悼亡之痛不着一字。"},
+  {id:"W11",t:"添字丑奴儿·窗前谁种芭蕉树",form:"词",p:"晚年",pl:"未确指",yr:"南渡后",x:"窗前谁种芭蕉树，阴满中庭，阴满中庭，叶叶心心、舒展有余清。\n伤心枕上三更雨，点滴霖霪，点滴霖霪，愁损北人，不惯起来听。",src:"校注正集；四印斋本调作《添字采桑子》",ex:"校注正文“窗前谁种”“愁损北人”；四印斋本作“种得”“愁损离人”。“北人”直指南渡流寓者。",th:["芭蕉","夜雨","北人","离愁"],e:{joy:0,longing:.4,sorrow:.85,national:.45},a:"“愁损北人，不惯起来听”是全部存词中身份感最直接的一句：北方人听不惯江南雨打芭蕉，乡愁被写成一个生理性失眠。四印斋本改“离人”，反而磨平了这个时代坐标。"},
+  {id:"W12",t:"渔家傲·天接云涛连晓雾",form:"词",p:"晚年",pl:"海上/未确指",yr:"南渡后（系年有争议）",x:"天接云涛连晓雾，星河欲转千帆舞。仿佛梦魂归帝所，闻天语，殷勤问我归何处。\n我报路长嗟日暮，学诗谩有惊人句。九万里风鹏正举。风休住，蓬舟吹取三山去。",src:"校注正集；四印斋本",ex:"",th:["云涛","星河","鹏","蓬舟","三山"],e:{joy:.15,longing:.4,sorrow:.3,national:.4},a:"以梦境回答现实困境：“路长嗟日暮”是困顿，“九万里风鹏正举”是超越。此词说明李清照的风格并不止于婉约，亦有豪放超逸的一翼。"},
+  {id:"W13",t:"武陵春·风住尘香花已尽",form:"词",p:"晚年",pl:"金华",yr:"约1135（绍兴五年金华寓居时）",x:"风住尘香花已尽，日晚倦梳头。物是人非事事休，欲语泪先流。\n闻说双溪春尚好，也拟泛轻舟。只恐双溪舴艋舟，载不动、许多愁。",src:"校注正集；四印斋本；《易安居士事辑》系于金华寓居时",ex:"校注断句“载不动、许多愁”；诸本题作“春晚”“暮春”等。",th:["花尽","梳头","双溪","舟","愁"],e:{joy:0,longing:.4,sorrow:1,national:.3},a:"“也拟泛轻舟”刚刚升起游春的念头，立刻被“只恐舴艋舟载不动许多愁”压住。愁被赋予重量，却不是比喻游戏，而是晚年流寓经验的具体化。"},
+  {id:"W14",t:"声声慢·寻寻觅觅",form:"词",p:"晚年",pl:"临安/未确指",yr:"晚年（《贵耳集》称晚年作，多数学者从之）",x:"寻寻觅觅，冷冷清清，凄凄惨惨戚戚。乍暖还寒时候，最难将息。三杯两盏淡酒，怎敌他、晚来风急。雁过也，正伤心，却是旧时相识。\n满地黄花堆积，憔悴损，如今有谁忺摘。守著窗儿，独自怎生得黑。梧桐更兼细雨，到黄昏、点点滴滴。这次第，怎一个、愁字了得？",src:"校注正集；四印斋本",ex:"校注正文“如今有谁忺摘”（忺 xiān，快意、适意之意），《词林万选》等作“堪”；“晚来风急”一作“晓来风急”。本页从校注本并注异文。",th:["叠字","淡酒","雁","黄花","梧桐细雨"],e:{joy:0,longing:.5,sorrow:1,national:.25},a:"十四叠字由动作而环境而心境，随后淡酒、过雁、黄花、梧桐细雨层层加压。“有谁忺摘”比通行“堪摘”更冷：不是无人可摘，而是无心可摘。结尾说“怎一个愁字了得”，恰说明前面所有意象都在寻找“愁”之外的表达。"},
+  {id:"W15",t:"永遇乐·元宵",form:"词",p:"晚年",pl:"临安",yr:"晚年（南宋临安元宵）",x:"落日熔金，暮云合璧，人在何处。染柳烟浓，吹梅笛怨，春意知几许。元宵佳节，融和天气，次第岂无风雨。来相召，香车宝马，谢他酒朋诗侣。\n中州盛日，闺门多暇，记得偏重三五。铺翠冠儿、捻金雪柳、簇带争济楚。如今憔悴，风鬟霜鬓，怕见夜间出去。不如向，帘儿底下，听人笑语。",src:"校注正集（题据《贵耳集》补）；四印斋本；刘辰翁有和作“依李清照《永遇乐》”",ex:"校注正文“风鬟霜鬓”；四印斋本作“风鬟雾鬓”。",th:["元宵","中州盛日","帘","今昔对比"],e:{joy:.1,longing:.7,sorrow:.9,national:.8},a:"“中州盛日”与“如今憔悴”形成全词骨架。末句“听人笑语”把热闹推到帘外，使个人的失落同时成为故国沦丧之后的文化沉默。宋末刘辰翁诵此词“为之涕下”，可见其遗民共鸣之力。"},
+  {id:"P1",t:"浯溪中兴颂诗和张文潜（其一）",form:"诗",p:"早年",pl:"汴京/未确指",yr:"早年（和作，系年未确）",x:"五十年功如电扫，华清宫柳咸阳草。\n五坊供奉斗鸡儿，酒肉堆中不知老。\n胡兵忽自天上来，逆胡亦是奸雄才。\n勤政楼前走胡马，珠翠踏尽香尘埃。\n何为出战辄披靡，传置荔枝多马死。\n尧功舜德本如天，安用区区纪文字。\n著碑铭德真陋哉，乃令神鬼磨山崖。\n子仪光弼不自猜，天心悔祸人心开。\n夏商有鉴当深戒，简策汗青今具在。\n君不见当时张说最多机，虽生已被姚崇卖。",src:"校注《易安诗全集》；《清波杂志》卷八等引",ex:"",th:["咏史","唐鉴","兴亡"],e:{joy:0,longing:0,sorrow:.3,national:.75},a:"少女时代和前辈张耒咏史，评骘唐玄宗天宝之乱而归宿于“夏商有鉴当深戒”——一个十几岁的女子与士大夫同题论史，周煇《清波杂志》记时人“多以少作而异之”。其咏史眼光与晚年《乌江》一脉相承。"},
+  {id:"P2",t:"晓梦",form:"诗",p:"青州屏居",pl:"未确指",yr:"系年未确",x:"晓梦随疏钟，飘然蹑云霞。因缘安期生，邂逅萼绿华。\n秋风正无赖，吹尽玉井花。共看藕如船，同食枣如瓜。\n翩翩坐上客，意妙语亦佳。嘲辞斗诡辩，活火分新茶。\n虽非助帝功，其乐莫可涯。人生能如此，何必归故家。\n起来敛衣坐，掩耳厌喧哗。心知不可见，念念犹咨嗟。",src:"校注《易安诗全集》；《诗女史》卷十一等引",ex:"",th:["游仙","安期生","萼绿华","分茶"],e:{joy:.85,longing:.2,sorrow:.1,national:0},a:"以李白一路的游仙笔法写梦中与仙人嘲辩、分茶的快意，醒后“掩耳厌喧哗”。诗中的“活火分新茶”可与《转调满庭芳》“活火分茶”互证，显示博弈、茶事、神仙典故皆入其笔端——被“婉约”遮蔽的博杂一面。"},
+  {id:"P3",t:"乌江（一名夏日绝句）",form:"诗",p:"南渡流离",pl:"乌江",yr:"建炎三年（1129，通行系年，非定论）",x:"生当作人杰，死亦为鬼雄。\n至今思项羽，不肯过江东。",src:"校注《易安诗全集》题《乌江》；《诗女史》等引，题作《夏日绝句》",ex:"校注注：《夏日绝句》为《彤管遗编》《名媛诗归》等所题；通行系年系于建炎三年赵明诚缒城宵遁事之后，属合理推断而非文献明文。",th:["项羽","气节","家国"],e:{joy:0,longing:.2,sorrow:.4,national:1},a:"二十字全无女性闺阁语汇，借项羽不肯过江东立起人格标尺。其锋芒与《词论》评古人的自信同源，都是“以历史人物论当下气节”的写法。"},
+  {id:"P4",t:"题八咏楼",form:"诗",p:"晚年",pl:"金华",yr:"约1135（绍兴五年金华）",x:"千古风流八咏楼，江山留与后人愁。\n水通南国三千里，气压江城十四州。",src:"校注《易安诗全集》；《方舆胜览》卷七等引；校注按当作于绍兴五年清照在金华时",ex:"",th:["八咏楼","江山","十四州"],e:{joy:.1,longing:.1,sorrow:.5,national:.9},a:"“江山留与后人愁”把个人流寓之愁折算成地理与国势之愁；“水通南国三千里，气压江城十四州”以对仗撑开东南全局的气象，一个流寓的寡妇在楼上为整个江南体量山河——这是易安诗最阔大的两行。"},
+  {id:"P5",t:"上枢密韩肖胄诗（节选）",form:"诗",p:"晚年",pl:"临安",yr:"1133（绍兴癸丑五月）",x:"三年夏六月，天子视朝久。凝旒望南云，垂衣思北狩。……\n不乞隋珠与和璧，只乞乡关新信息。灵光虽在应萧萧，草中翁仲今何若。\n嫠家父祖生齐鲁，位下名高人比数。当时稷下纵谈时，犹记人挥汗成雨。\n子孙南渡今几年，漂流遂与流人伍。欲将血泪寄山河，去洒东山一抔土。",src:"校注《易安诗全集》；《云麓漫钞》卷十四等引",ex:"",th:["使金","乡关","血泪山河"],e:{joy:0,longing:.2,sorrow:.5,national:1},a:"绍兴三年宋遣使通问二帝，李清照以“嫠家”（寡妇）身份上诗当朝枢密，自陈“不敢望公之车尘”而请托国事。“欲将血泪寄山河，去洒东山一抔土”是她存诗中最直接的故土宣言：齐鲁之土，是她父祖与故国共同的地望。"},
+  {id:"P6",t:"上赵挺之（残句）",form:"诗",p:"婚后汴京",pl:"汴京",yr:"1102（崇宁元年前后）",x:"何况人间父子情。",src:"校注《易安诗全集》辑；张掞序《洛阳名园记》、《癸巳类稿》卷十五等引",ex:"校注按：崇宁元年定党籍，父格非入党籍；张掞序载“上赵相救其父云：‘何况人间父子情。’”又按：黄庭坚《忆邢敦父》诗亦有此句，疑用成句或暗合。",th:["党争","救父","翁媳"],e:{joy:0,longing:.1,sorrow:.6,national:.2},a:"一句残诗，是李清照在翁（赵挺之，排元祐党人）与父（李格非，元祐党人）之间左右为难的唯一直接证词。上诗救父而翁不为动，其后她与赵家门户的疏离，可由此读出。"},
+  {id:"E1",t:"词论（节选）",form:"文",p:"青州屏居",pl:"未确指",yr:"系年未确（南渡前后诸说）",x:"逮至本朝，礼乐文武大备……始有柳屯田永者……虽协音律，而词语尘下。……至晏元献、欧阳永叔、苏子瞻，学际天人，作为小歌词，直如酌蠡水于大海，然皆句读不葺之诗尔，又往往不协音律者何耶？盖诗文分平侧，而歌词分五音，又分五声，又分六律，又分清浊轻重。……王介甫、曾子固文章似西汉，若作一小歌词，则人必绝倒，不可读也。乃知别是一家，知之者少。后晏叔原、贺方回、秦少游、黄鲁直出，始能知之。又晏苦无铺叙；贺苦少典重；秦专主情致，而少故实，譬如贫家美女，虽极妍丽丰逸，而终乏富贵态；黄即尚故实，而多疵病，譬如良玉有瑕，价自减半矣。",src:"校注《易安文正集》；赖《苕溪渔隐丛话》后集卷三十三保存【S4】",ex:"全文历评柳永、张先、宋祁、晏殊、欧阳修、苏轼、王安石、曾巩、晏几道、贺铸、秦观、黄庭坚。胡仔讥其“历评诸公歌词皆摘其短，无一免者，此论未公”。",th:["词别是一家","五音六律","铺叙","故实"],e:null,a:"中国文学批评史上第一篇系统的词体专论：以“别是一家”划清词与诗的文体边界，又以“铺叙、典重、故实”立词的审美标准。被批评的每一位都是当朝大宗师——这份名单本身就是她批评锋芒的证明。"},
+  {id:"E2",t:"金石录后序（节选）",form:"文",p:"晚年",pl:"临安",yr:"1134（绍兴四年；文末署“绍兴二年”系传抄之误）",x:"余建中辛巳，始归赵氏……每朔望谒告出，质衣，取半千钱，步入相国寺，市碑文果实。归，相对展玩咀嚼，自谓葛天氏之民也。\n余性偶强记，每饭罢，坐归来堂烹茶，指堆积书史，言某事在某书、某卷、第几叶、第几行，以中否角胜负，为饮茶先后。中即举杯大笑，至茶倾覆怀中，反不得饮而起。甘心老是乡矣。\n至靖康丙午岁，侯守淄川，闻金寇犯京师，四顾茫然，盈箱溢箧，且恋恋，且怅怅，知其必不为己物矣。……十二月，金人陷青州，凡所谓十余屋者，已皆为煨烬矣。……八月十八日，遂不起。取笔作诗，绝笔而终，殊无分香卖履之意。\n……呜呼！余自少陆机作赋之二年，至过蘧瑗知非之两岁，三十四年之间，忧患得失，何其多也。然有有必有无，有聚必有散，乃理之常。人亡弓，人得之，又胡足道！",src:"校注《易安文正集》（以吕无党抄本为底本）；校注按：文末署“绍兴二年玄黓岁”，瑞桂堂暇录本作“绍兴四年”，与洪迈《容斋四笔》所载合【S2·S15】",ex:"校注按语：后序所署年月及序内各事日期多有抵牾，详见校注附录《李清照事迹编年》。另有“王播”当作“王涯”之著名校勘（何义门校）。",th:["赌书泼茶","金石聚散","靖康煨烬","绝笔而终"],e:{joy:.05,longing:.4,sorrow:.8,national:.3},a:"研究李清照生平的第一手核心文献：婚后学术共同体、靖康文物散佚史、赵明诚临终、晚年流离，全部出自本人之手。“人亡弓，人得之，又胡足道”以故典自遣，哀而不溃——散文成就不亚于词。"},
+  {id:"E3",t:"打马赋（节选）",form:"文",p:"晚年",pl:"金华",yr:"1134前后（金华侨居）",x:"打马爰兴，摴蒲遂废。实博弈之上流，乃闺房之雅戏。……\n辞曰：佛狸定见卯年死，贵贱纷纷尚流徙。满眼骅骝杂騄駬，时危安得真致此。老矣谁能志千里，但愿相将过淮水。",src:"校注《易安文正集》；《诗女史》题《打马图赋》引序“予性专博，昼夜每忘食事”【S10】",ex:"“佛狸”指北魏太武帝（代指金主）；赋以博弈喻兵法，实写南渡忧愤。",th:["打马博弈","兵法","过淮水"],e:{joy:0,longing:0,sorrow:.35,national:.9},a:"以闺房雅戏“打马”托寓恢复之志，结尾“老矣谁能志千里，但愿相将过淮水”化用曹操“老骥伏枥”而落到江南防线的“淮水”——游戏文字的末二句，是《乌江》之后又一处国士之音。"}
+];
+const PLACES=[
+  {n:"济南·章丘",lat:36.7170,lng:117.5360,era:"早年",p:"出生与早年",w:["W1","P1"],note:"《宋史》称李格非济南人；属县章丘说为主流，历城说并存。柳絮泉故宅说属后世附会。",s:["S1","S14"]},
+  {n:"汴京（开封）",lat:34.7971,lng:114.3094,era:"婚后汴京",p:"婚后与党争",w:["W3","W4","W5","P6"],note:"相国寺市碑文、太学谒告、党争上诗救父均在此。",s:["S2","S9"]},
+  {n:"青州",lat:36.6958,lng:118.4836,era:"青州屏居",p:"屏居十年",w:["W6","W7","P2"],note:"归来堂赌书；靖康后故第十余屋书册化为煨烬。",s:["S2"]},
+  {n:"建康（南京）",lat:32.0603,lng:118.7969,era:"南渡流离",p:"南渡",w:["W8","W9","W10"],note:"明诚起复知建康府，建炎三年八月卒于此。",s:["S2","S9"]},
+  {n:"乌江（今安徽和县）",lat:31.7063,lng:118.3694,era:"南渡流离",p:"南渡途经",w:["P3"],note:"《乌江》诗通行系年地（建炎三年途经），系年非定论。",s:["S14"]},
+  {n:"临安（杭州）",lat:30.2741,lng:120.1551,era:"晚年",p:"晚年居止",w:["W11","W12","W13","W14","W15","P5","E2"],note:"行在所在；《声声慢》《永遇乐》诸晚年词与《金石录后序》相关地。",s:["S2","S13"]},
+  {n:"金华",lat:29.0791,lng:119.6475,era:"晚年",p:"晚年流寓",w:["P4","E3"],note:"绍兴五年流寓地：《武陵春》《题八咏楼》《打马赋》。",s:["S13","S10"]}
+];
+const SOURCES=[
+  ["S1","《宋史》卷444·李格非传","A","确认父、夫、号、诗文名；正史底线事实。未载生卒年，仅言格非“济南人”，属县无明文。"],
+  ["S2","李清照《金石录后序》","A","生平第一手文献：婚后生活、靖康散佚、南渡行踪。文末署年系年争议见对校记。"],
+  ["S3","《漱玉词》四印斋重刊本","C","作品文本与校记；端木埰序辨诬；“不类/疑伪”标注是防伪依据。"],
+  ["S4","《苕溪渔隐丛话》后集卷33所载《词论》","B","词学主张“词别是一家”的主要文献；胡仔同时提出批评。"],
+  ["S5","王灼《碧鸡漫志》卷二","B","同时代才力评价（“当推词采第一”），并载改嫁争议（持贬抑态度）。"],
+  ["S6","陈振孙《直斋书录解题》卷21","B","著录《漱玉集》一卷、别本五卷；“晚岁颇失节”为宋人道德评价。"],
+  ["S7","李心传《建炎以来系年要录》","B","张汝舟讼事记载；【待核实：卷次与点校本页码】。"],
+  ["S8","俞正燮《癸巳类稿·易安居士事辑》","C","生平辑佚与辨诬集大成；生年推算依据；清人辨诬还有陆心源、李慈铭。【S14】"],
+  ["S9","《宋人轶事汇编》卷14","C","《醉花阴》轶事与归来堂生活细节，宜与《后序》互证。"],
+  ["S10","《诗女史》/《诗女史纂》卷11","C","保存《乌江》《晓梦》《春残》《打马图赋序》等。"],
+  ["S11","本项目申报材料","C","四层语料库、课堂做减法/AI做加法等教学设计；非史料。"],
+  ["S12","《苕溪渔隐丛话》前集卷60","B","改嫁张汝舟与《上内翰綦公启》记载；【待核实】。"],
+  ["S13","王仲闻《李清照集校注》（人民文学出版社，初版1964/1979）","B","主要校勘底本：词88首分正集43/存疑14/误题29/补遗2、佚词1、残句13则；诗33；文9；附录事迹编年。电子文本见<a href=\"https://ctext.org/wiki.pl?if=gb&chapter=242993\" target=\"_blank\" rel=\"noopener\">ctext（中国哲学书电子化计划）</a>、<a href=\"https://lfglib.cn/text/poemlib/209296.html\" target=\"_blank\" rel=\"noopener\">流芳阁所录全文</a>；本页数据总览篇目与存疑/误题按语即据此核对。"],
+  ["S14","现代研究：黄盛璋《李清照事迹考辨》、黄墨谷、毕宝魁（生年1083说）、艾朗诺《才女之累》等","D","系年、真伪、改嫁问题参照；现代学界多倾向改嫁记载可信；【待核实：版本页码】。"],
+  ["S15","洪迈《容斋四笔》卷五","B","亲见《金石录后序》原稿，记“时绍兴四年也，易安年五十二矣”，为后序系年主流依据。"],
+  ["S16","知识图谱网·宋·李清照条目（编号27794）","B","cnkgraph.com 人物数据库（需登录，条目全文经站点开放接口获取；<a href=\"https://cnkgraph.com/People/%E5%AE%8B/%E6%9D%8E%E6%B8%85%E7%85%A7/27794\" target=\"_blank\" rel=\"noopener\">条目链接</a>）。含《历代人名大辞典》《全宋诗》《词学图录》《全宋文》四种辞书条目：生年均1084、籍贯齐州章丘（CN370181）、卒年约1151/“七十馀”说——生年籍贯与本项目吻合，卒年异说已并入争议卡。"]
+];
+const DISPUTES=[
+  {t:"改嫁张汝舟：宋人多载，清人辨诬，现代多倾向可信",for:["李心传《要录》载张汝舟妻李氏讼其妄增举数，李氏即格非女易安居士。【S7】","王灼《碧鸡漫志》：“赵死，再嫁某氏，讼而离之。”【S5】","陈振孙：“晚岁颇失节。”【S6】","胡仔引《上内翰綦公启》“猥以桑榆之晚景，配兹驵侩之下材”。【S12】"],against:["俞正燮《易安居士事辑》认为是“张飞卿玉壶”事被误改，陆心源、李慈铭续辨。【S8】","现代仍有异议者；但黄盛璋、王仲闻及艾朗诺《才女之累》均倾向改嫁记载可信，且指出“辩诬”背后是后世贞节观。【S14】"],v:"现代学界主流倾向“确有改嫁”，但应并列宋人记载与辨诬说及双方论据，不用网传段子替代文献。"},
+  {t:"生年：1084为通行，另有1081、1083两说",for:["俞正燮据“元符二年（1099）十八岁适赵明诚”推生年1084。【S8】"],against:["胡适《词选》附传主张元丰四年（1081）；毕宝魁《李清照生年新说》力主1083。【S14】"],v:"统一写作“约1084”，注明异说并存；不可写成正史明文。"},
+  {t:"卒年与卒地：约1151还是约1155",for:["学界多系于绍兴二十五年（1155）前后，亦有1160年前后诸说。【S14】"],against:["《中国历代人名大辞典》《词学图录》作约1151。【S16】","《全宋诗》《全宋文》据陆游《渭南文集·夫人孙氏墓志铭》“卒年七十馀”，系卒于绍兴二十一年（1151）以后。【S16】","正史无载；卒地绍兴、临安、金华诸说不一，葬地不可考，网传墓址无据。【S14】"],v:"卒年并列“约1151（七十馀说）”与“约1155（通行推算）”，均注明系推算；卒地存而不论。"},
+  {t:"《金石录后序》系年：绍兴四年为主流",for:["洪迈《容斋四笔》亲见原稿：“时绍兴四年也，易安年五十二矣。”【S15】","与序内“三十四年之间”（1101—1134）自洽。【S2】"],against:["文末今本署“绍兴二年”，王璠考为传抄之误；黄墨谷主绍兴五年说。【S14】"],v:"以绍兴四年（1134）为通行，注明文末署年系传抄问题。"},
+  {t:"《乌江》（夏日绝句）系年：建炎三年为通行推断",for:["通行说法系于建炎三年（1129）赵明诚罢建康守、缒城宵遁事之后，夫妇舟过乌江。【S14】"],against:["文献明文仅见诗作著录（《诗女史》等），系年出自后人推断。"],v:"可写“通行系年1129，非定论”，教学时说明推断链条。"},
+  {t:"籍贯：济南无争议，属县有章丘、历城两说",for:["《宋史》明言李格非“济南人”。【S1】","章丘说为主流（今明水街道有纪念建筑）。【S14】"],against:["历城说亦有主张者；《宋史》仅至府名，未指属县。"],v:"写“齐州济南人”，注属县两说并存，避免只写“章丘”为定论。"},
+  {t:"《漱玉词》并非每首皆真作",for:["四印斋本自注《采桑子》“不类易安手笔”、《浣溪沙·绣幕芙蓉》“此尤不类”、《临江仙·玉瘦檀轻》“疑有伪”。【S3】","王仲闻立存疑14首、误题29首专类；《点绛唇·蹴罢秋千》《生查子》列存疑。【S13】"],against:["赵万里以词意浅显疑《减字木兰花》；王仲闻认为以词意断真伪不妥，仍收正集——真伪判断存在方法分歧。【S13】"],v:"存疑与误题词单列，不用于人格与风格核心判断；引用时注明底本处理。"}
+];
+const COLLATE=[
+  {t:"醉花阴：人比 vs 人似",old:"四印斋本正文：“莫道不销魂，帘卷西风，人比黄花瘦。”",now:"校注本以《乐府雅词》为底：“……人似黄花瘦”，注“比”为通行别本。",v:"页面前版与知识库均作“人比”；现正文改从校注本作“人似”，弹窗注异文。“人比”流传更广（因《宋人轶事汇编》引述），教学引用时应说明两本差异。"},
+  {t:"临江仙：人老建康城 vs 人客建安城",old:"四印斋本：“春归秣陵树，人老建康城。”",now:"校注本：“人客建安城”，且疑从《词学丛书》本《乐府雅词》作“建安”为是。",v:"页面前版作“人老建康城”；现改从校注本作“人客建安城”并注四印斋异文。“秣陵”与“建安/建康”的地望关系，可作为课堂校勘讨论案例。"},
+  {t:"添字丑奴儿：离人 vs 北人",old:"四印斋本：“愁损离人，不惯起来听。”",now:"校注本：“愁损北人，不惯起来听。”",v:"“北人”直接点出南渡者身份，时代坐标更强；页面前版未收此词，现为新增，并说明两本差异。"},
+  {t:"孤雁儿：没个堪倚 vs 没个人堪寄",old:"四印斋本调作《御街行》：“一枝折得，人间天上，没个堪倚。”",now:"校注本调作《孤雁儿》：“没个人堪寄。”",v:"“寄”字与折梅寄远典呼应，校注本胜；序“世人作梅词，下笔便俗”亦为校注本所存，是理解其好胜性格的重要材料。"},
+  {t:"声声慢：堪摘 vs 忺摘；晚来 vs 晓来",old:"通行本：“如今有谁堪摘”“晚来风急”。",now:"校注本：“如今有谁忺摘”（忺，适意之意；《词林万选》等作“堪”）；“晚来”一作“晓来”。",v:"页面前版作“堪摘”；现从校注本作“忺摘”并注异文。此为“意象—字感”讨论的好材料：忺摘写无心，堪摘写无花。"},
+  {t:"念奴娇：晨梳 vs 晨流",old:"四印斋本：“清露晨梳，新桐初引。”",now:"校注本：“清露晨流，新桐初引”，语本《世说新语·赏誉》。",v:"页面前版未收此词，现为新增。“晨流”有《世说》出处，四印斋“晨梳”或为形误或意改。"},
+  {t:"金石录后序文末署年：绍兴二年 vs 四年",old:"今传各本文末均署“绍兴二年玄黓岁，壮月朔甲寅，易安室题”。",now:"校注注：瑞桂堂暇录本作“绍兴四年”，与洪迈《容斋四笔》“时绍兴四年也，易安年五十二矣”相合；另序内“三十四年之间”亦自洽于1134年。",v:"时间轴与弹窗均按绍兴四年呈现，注明文末署年为传抄问题（王璠考）；黄墨谷绍兴五年说并存。"},
+  {t:"乌江／夏日绝句：题名与出处",old:"页面前版题《夏日绝句》，出处仅《诗女史纂》。",now:"校注题《乌江》，文引《诗女史》卷十一、《彤管遗编续集》《名媛诗归》《章丘县志》等；《夏日绝句》为诸本别题。",v:"页面改题“乌江（一名夏日绝句）”，系年标“建炎三年通行说，非定论”。"}
+];
+
+function render(){
+  document.getElementById('analysis-list').innerHTML=ANALYSIS.map(a=>'<li><b>'+a.t+'</b>：'+a.x+' '+chips(a.s)+'</li>').join('');
+  document.getElementById('timeline-list').innerHTML=TIMELINE.map(t=>'<div class="year-card"><div class="yr">'+t.y+'</div><span class="tag">'+t.p+'</span><p>'+t.e+'</p>'+chips(t.s)+'</div>').join('');
+  document.getElementById('source-rows').innerHTML=SOURCES.map(s=>'<tr><td><b>'+s[0]+'</b></td><td>'+s[1]+'</td><td><span class="chip '+s[2].toLowerCase()+'">'+s[2]+'</span></td><td>'+s[3]+'</td></tr>').join('');
+  document.getElementById('dispute-cards').innerHTML=DISPUTES.map(d=>'<div class="card dispute"><h3>'+d.t+'</h3><div class="two-col"><div class="mini"><b>支持/记载</b><ul>'+(d.for.length?d.for.map(x=>'<li>'+x+'</li>').join(''):'<li>无</li>')+'</ul></div><div class="mini"><b>质疑/辨析</b><ul>'+(d.against.length?d.against.map(x=>'<li>'+x+'</li>').join(''):'<li>无</li>')+'</ul></div></div><p class="mini" style="margin-top:10px;color:var(--accent)">判定：'+d.v+'</p></div>').join('');
+  document.getElementById('collate-cards').innerHTML=COLLATE.map(d=>'<div class="card collate"><h3>'+d.t+'</h3><p class="mini"><b>旧版/四印斋：</b>'+d.old+'</p><p class="mini"><b>校注本：</b>'+d.now+'</p><p class="mini" style="margin-top:8px;color:var(--cinnabar)">处理：'+d.v+'</p></div>').join('');
+
+  // stats bars
+  const CORPUS={"正集词": {"n": 43, "items": ["南歌子·天上星河轉", "轉調滿庭芳·芳草池塘", "漁家傲·天接雲濤連曉霧", "如夢令·常記溪亭日暮", "如夢令·昨夜雨疏風驟", "多麗·小樓寒（詠白菊）", "菩薩蠻·風柔日薄春猶早", "菩薩蠻·歸鴻聲斷殘雲碧", "浣溪沙·莫許杯深琥珀濃", "浣溪沙·小院閒窗春色深", "浣溪沙·淡蕩春光寒食天", "鳳凰台上憶吹簫·香冷金猊", "一剪梅·紅藕香殘玉簟秋", "蝶戀花·淚濕羅衣脂粉滿（晚止昌樂館寄姊妹）", "蝶戀花·暖雨晴風初破凍", "鷓鴣天·寒日蕭蕭上鎖窗", "小重山·春到長門春草青", "怨王孫·湖上風來波浩渺", "臨江仙·庭院深深深幾許", "醉花陰·薄霧濃雲愁永晝", "好事近·風定落花深", "訴衷情·夜來沈醉卸妝遲", "行香子·草際鳴蛩（七夕）", "孤雁兒·藤牀紙帳朝眠起", "滿庭芳·小閣藏春（殘梅）", "玉樓春·紅酥肯放瓊苞碎（紅梅）", "漁家傲·雪裏已知春信至", "清平樂·年年雪裏", "鷓鴣天·暗淡輕黃體性柔（桂花）", "添字醜奴兒·窗前誰種芭蕉樹", "憶秦娥·臨高閣", "念奴嬌·蕭條庭院（春情）", "永遇樂·元宵", "長壽樂·南昌生日", "蝶戀花·永夜厭厭歡意少（上巳召親族）", "武陵春·風住塵香花已盡", "聲聲慢·尋尋覓覓", "點絳唇·寂寞深閨", "減字木蘭花·賣花擔上", "攤破浣溪沙·揉破黃金萬點輕", "攤破浣溪沙·病起蕭蕭兩鬢華", "瑞鷓鴣·雙銀杏", "慶清朝慢·禁幄低張"], "extra": ["失調名·條脫閒揎繫五絲", "失調名·元旦詞"], "note": "篇目与次序从王仲闻校注本卷一正集目录（词 43 首），重名篇目已标注首句（依校注本目录/词序或通行异题）；另有失调名残句 2 则随正集辑录。注意：正集临江仙后引录的欧阳修《蝶恋花·庭院深深》仅为参照原词（校注按：实为冯延巳作），不计入 43 首。"}, "存疑词": {"n": 14, "items": ["怨王孫·夢斷漏悄", "怨王孫·帝里春晚", "生查子·年年玉鏡臺", "醜奴兒·晚來一陣風兼雨", "點絳唇·蹴罷秋千", "浪淘沙·簾外五更風", "臨江仙·庭院深深深幾許（梅）", "殢人嬌·後亭梅開有感", "青玉案·征鞍不見邯鄲路（送別）", "浣溪沙·髻子傷春慵更梳", "浣溪沙·繡面芙蓉一笑開", "浪淘沙·素約小腰身", "鷓鴣天·枝上流鶯和淚聞", "青玉案·一年春事都來幾"], "extra": ["失調名（朱秋娘集句·教我甚情懷）"], "note": "王仲闻校注本卷一末“附存疑之作”14 首原目；重名篇目已标注首句确认是哪一首。点击各篇可看王本所记疑问焦点（别作何人之词）。另有失调名 1 则（朱秋娘集句，其人其词归属可疑）。"}, "误题词": {"n": 29, "items": ["玉燭新·溪源新臘後", "品令·零落殘紅", "春光好·看看臘盡春回", "河傳·梅影", "七娘子·清香浮動到黃昏", "憶少年·疏疏整整", "玉樓春·臘梅", "柳梢春·春晚", "點絳唇·春晚", "青玉案·春晚", "如夢令·閨怨", "菩薩蠻·閨情", "生查子·元夕有懷", "浣溪沙·春暮", "孤鸞·早梅", "品令·急雨驚秋曉", "搗練子·欺萬木", "喜團圓·輕攢碎玉", "清平樂·寒溪過雪", "二色宮桃·鏤玉香苞", "小桃紅·後園春早", "行香子·天與秋光", "泛蘭舟·霜月亭亭時節", "遠朝歸·金谷先春", "遠朝歸·新律才交", "十月梅·千林凋盡", "真珠髻·紅梅", "擊梧桐·雪葉紅凋", "沁園春·山驛蕭疏"], "extra": ["失調名（周邦彥句）", "失調名（清·顧貞立句）"], "note": "王仲闻校注本“误题李清照撰之作品”29 首原目，重名篇目（品令 2、遠朝歸 2）已标注首句区分。点击各篇可看真实作者。另有失调名 2 则（周邦彦句、清·顾贞立句，均为误题）。"}, "补遗词": {"n": 2, "items": ["新荷葉", "木蘭花令"], "extra": ["失調名集殘句"], "note": "辑补 2 首；另有失调名集残句（原 10 则，2 则已入误题，计 8 则）。"}, "佚词": {"n": 1, "items": ["鵲橋仙·和李易安金魚池蓮"], "extra": [], "note": "佚词 1 首（金鱼池莲）；另一首《鹊桥仙·和李易安金鱼池莲》系他人和作，非清照词，不计。"}, "残句": {"n": 13, "items": ["失調名（正集辑录）","失調名·元旦詞（正集辑录）","失調名（存疑·朱秋娘集句）","失調名（误题·周邦彥句）","失調名（误题·清·顾贞立句）","失調名集殘句 8 则（补遗）"], "extra": [], "note": "残句 13 则 = 正集失调名 2 则 ＋ 存疑 1 则 ＋ 误题 2 则 ＋ 补遗集残句 8 则（集残句原 10 则，其中 2 则因已入误题类故只计 8 则）。"}, "诗": {"n": 33, "items": ["浯溪中興頌詩和張文潛", "又", "上樞密韓肖胄詩", "又", "題八詠樓", "皇帝閣端午帖子", "皇後閣端午帖子", "夫人閣端午帖子", "偶成", "皇帝閣春帖子", "貴妃閣春帖子", "烏江", "分得知字", "曉夢", "春殘", "感懷", "釣台", "失題", "失題", "上趙挺之", "上趙挺之", "失題", "失題", "詠史", "失題", "失題", "失題", "失題", "失題", "失題", "失題", "失題", "失題"], "extra": [], "note": "含端午帖子词与残句；上枢密韩肖胄诗、浯溪中兴颂诗等一题数首，文件按首计。"}, "文正集": {"n": 8, "items": ["打馬賦", "打馬圖序", "投翰林學士綦崇禮啟", "金石錄後序", "祭趙湖州文", "漢巴官鐵量銘跋尾注", "詞論", "賀人孿生啟"], "extra": [], "note": "词论、金石录后序、打马赋、打马图序、投綦崇礼启等 8 篇。"}, "文补遗": {"n": 1, "items": ["琴銘"], "extra": [], "note": "补遗 1 篇。"}, "打马例论": {"n": 13, "items": ["一、「鋪盆例」論", "二、「本採例」論", "三、「下馬例」論", "四、「行馬例」論之一", "五、「行馬例」論之二", "六、「行馬例」論之三", "七、「打馬例」論之一", "八、「打馬例」論之二", "九、「打馬例」論之三", "十、「倒行例」論", "十一、「入夾例」論", "十二、「落塹例」論", "十三、「倒盆例」論"], "extra": [], "note": "《打马图经》各例论 13 条，附于校注本。"}};
+  window._CORPUS=CORPUS;
+  const LINKMAP={'浯溪中興頌詩和張文潛':'P1','曉夢':'P2','烏江':'P3','題八詠樓':'P4','上樞密韓肖胄詩':'P5','詞論':'E1','金石錄後序':'E2','打馬賦':'E3'};
+  // 校注本目录条目（词牌·首句，与 CORPUS items 一致）→ 本页《作品研读》收录篇目 id
+  const TRADMAP={'漁家傲·天接雲濤連曉霧':'W12','如夢令·常記溪亭日暮':'W1','如夢令·昨夜雨疏風驟':'W2','鳳凰台上憶吹簫·香冷金猊':'W6','一剪梅·紅藕香殘玉簟秋':'W3','臨江仙·庭院深深深幾許':'W8','醉花陰·薄霧濃雲愁永晝':'W4','孤雁兒·藤牀紙帳朝眠起':'W10','清平樂·年年雪裏':'W9','添字醜奴兒·窗前誰種芭蕉樹':'W11','念奴嬌·蕭條庭院（春情）':'W7','永遇樂·元宵':'W15','武陵春·風住塵香花已盡':'W13','聲聲慢·尋尋覓覓':'W14','減字木蘭花·賣花擔上':'W5','曉夢':'P2','烏江':'P3','題八詠樓':'P4'};
+  window._TRADMAP=TRADMAP;
+  function chipSpans(items){
+    return items.map(t=>{
+      if(LINKMAP[t])return '<span><a href="javascript:void(0)" onclick="openPoem(\''+LINKMAP[t]+'\')">'+t+'</a></span>';
+      if(TRADMAP[t])return '<span><a href="javascript:void(0)" onclick="openPoem(\''+TRADMAP[t]+'\')">'+t+'</a></span>';
+      return '<span><a href="javascript:void(0)" onclick="openChipInfo(\''+encodeURIComponent(t)+'\')">'+t+'</a></span>';
+    }).join('');
+  }
+  function chipList(items){
+    return '<div class="chip-list">'+chipSpans(items)+'</div>';
+  }
+  window.pickStats=function(key){
+    const g=CORPUS[key];
+    let html='<div class="stats-detail"><h4>'+key+' · '+g.n+(key.indexOf('词')>=0?' 首':' 篇/条')+'<small>篇目从校注本目录（繁体），重名篇目标注首句确认是哪一首；点击任意篇目——本页收录者打开原文，存疑/误题者显示疑问焦点与真实作者</small></h4>';
+    if(g.note)html+='<div class="why">口径：'+g.note+'</div>';
+    html+='<p class="mini" style="margin:4px 0 10px">篇目出处：王仲闻《李清照集校注》（人民文学出版社）卷一目录及校注按语；电子全文见 <a href="https://lfglib.cn/text/poemlib/209296.html" target="_blank" rel="noopener">流芳阁所录校注本全文</a> · <a href="https://ctext.org/wiki.pl?if=gb&chapter=242993" target="_blank" rel="noopener">ctext 电子文本</a>（均新窗口打开）。</p>';
+    if(g.items.length)html+=chipList(g.items);
+    if(g.extra&&g.extra.length)html+='<div class="extra-note">另辑（不计入上数）：'+g.extra.join('；')+'</div>';
+    html+='</div>';
+    document.getElementById('stats-detail').innerHTML=html;
+    document.querySelectorAll('.comp-row').forEach(r=>r.classList.toggle('active',(r.dataset.key||r.dataset.cp||'')===key));
+    const d=document.getElementById('stats-detail');
+    if(d)d.scrollIntoView({behavior:'smooth',block:'nearest'});
+  };
+  window.pickCipai=function(name,items){
+    items=items||(window._CORPUS&&window._CORPUS._cp&&window._CORPUS._cp[name])||[];
+    document.getElementById('stats-detail').innerHTML='<div class="stats-detail"><h4>词牌「'+name+'」 · 正集 '+items.length+' 首<small>篇目从校注本目录，重名以首句区分；点击任意篇目可二次交互</small></h4>'+chipList(items)+'</div>';
+    document.querySelectorAll('.comp-row').forEach(r=>r.classList.toggle('active',(r.dataset.cp||'')===name));
+    const d=document.getElementById('stats-detail');
+    if(d)d.scrollIntoView({behavior:'smooth',block:'nearest'});
+  };
+  // 词分类（可点）
+  const CI=[["正集词","正集词",43,"#2f5568"],["存疑词","存疑词",14,"#45705f"],["误题词","误题词",29,"#a07d2c"],["补遗词","补遗词",2,"#7a8a95"],["佚词","佚词",1,"#b0b8bd"],["残句","残句",13,"#c9b28a"]];
+  const ciMax=43;
+  document.getElementById('ci-comp').innerHTML=CI.map(c=>'<div class="comp-row" data-key="'+c[1]+'" onclick="pickStats(\''+c[1]+'\')"><span>'+c[0]+'</span><div class="tr"><i style="width:'+(c[2]/ciMax*100)+'%;background:'+c[3]+'"></i></div><span class="v">'+c[2]+(c[1]==='残句'?' 则':' 首')+'</span></div>').join('')+'<p class="hint" style="margin-top:8px">合计 88 首：43＋14＋29＋2。点击任意分类查看篇目与口径说明；列表中每个篇目条目均可点击（弹原文或说明）。</p>';
+  // 诗文构成（可点）
+  const SH=[["易安诗","诗",33,"#45705f"],["易安文·正集","文正集",8,"#2f5568"],["易安文·补遗","文补遗",1,"#7a8a95"],["打马图经·例论","打马例论",13,"#a07d2c"]];
+  const shMax=33;
+  document.getElementById('shi-comp').innerHTML=SH.map(c=>'<div class="comp-row" data-key="'+c[1]+'" onclick="pickStats(\''+c[1]+'\')"><span>'+c[0]+'</span><div class="tr"><i style="width:'+(c[2]/shMax*100)+'%;background:'+c[3]+'"></i></div><span class="v">'+c[2]+' 篇</span></div>').join('')+'<p class="hint" style="margin-top:8px">点击查看全部篇目；篇目条目均可点击，页内收录者直达原文弹窗。</p>';
+  // 词牌（由正集 43 首标题实时统计，可点；每个词牌名下直接列出具体词作）
+  const cg={};
+  CORPUS._cp={};
+  CORPUS['正集词'].items.forEach(t=>{
+    let n=t.split('·')[0];
+    if(n==='攤破浣溪沙'||n==='浣溪沙')n='浣溪沙（含摊破）';
+    cg[n]=(cg[n]||0)+1;
+    (CORPUS._cp[n]=CORPUS._cp[n]||[]).push(t);
+  });
+  const entries=Object.entries(cg).sort((a,b)=>b[1]-a[1]);
+  const top=entries.filter(e=>e[1]>=2), rest=entries.filter(e=>e[1]<2);
+  const restN=rest.reduce((s,e)=>s+e[1],0);
+  const cpMax=top[0][1];
+  document.getElementById('cipai-comp').innerHTML=top.map(e=>'<div class="comp-row" data-cp="'+e[0]+'" onclick="pickCipai(\''+e[0]+'\')"><span>'+e[0]+'</span><div class="tr"><i style="width:'+(e[1]/cpMax*100)+'%;background:linear-gradient(90deg,#45705f,#2f5568)"></i></div><span class="v">'+e[1]+' 首</span></div>').join('')+'<div class="comp-row" data-cp="__rest__" onclick="pickRest()"><span>其余词牌</span><div class="tr"><i style="width:'+(restN/cpMax*100)+'%;background:#b8c4c9"></i></div><span class="v">'+restN+' 首</span></div><p class="hint" style="margin-top:8px">由正集 43 首标题实时统计；点击词牌行，在下方展开该词牌收录的具体词作（重名以首句区分），词名均可点击二次交互。</p>';
+  window.pickRest=function(){
+    pickCipai('其余词牌（各 1 首）',rest.map(e=>CORPUS._cp[e[0]]).flat());
+    document.querySelectorAll('.comp-row').forEach(r=>r.classList.toggle('active',r.dataset.cp==='__rest__'));
+  };
+  const IMG=[["花",37,108],["风",29,45],["香",23,35],["春",23,68],["雨",17,25],["愁",16,23],["梅",15,21],["酒",15,20],["梦",14,19],["帘",14,15],["月",12,14],["秋",12,24]];
+  const imMax=37;
+  const imColors=["#2f5568","#45705f","#a07d2c","#9d3b2f","#5e7a8a","#6d8a76","#b08d46","#8a5a4a","#4a6d82","#7d9385","#8f7a45","#57616b"];
+  document.getElementById('imagery-bars').innerHTML=IMG.map((c,i)=>'<div class="hbar" data-ch="'+c[0]+'" onclick="pickImagery(\''+c[0]+'\')" style="cursor:pointer"><b style="font-size:16px">'+c[0]+'</b><div class="tr"><i style="width:'+(c[1]/imMax*100)+'%;background:'+imColors[i%imColors.length]+'"></i></div><span class="v">'+c[1]+' 首 · '+c[2]+' 次</span></div>').join('')+'<p class="hint" style="margin-top:8px">以意象所在词首数排序；“花”之外，梅（15 首咏梅词）是她一生最持续的意象线索。点击条目可下钻。</p>';
+
+  // —— 意象下钻：细类拆分 + 出处篇目（基于本页收录 24 篇全文）——
+  const IMGPAT={'花':'花','风':'风','香':'香','春':'春','雨':'雨','愁':'愁','梅':'梅','酒':'酒','梦':'梦|夢','帘':'帘|簾','月':'月','秋':'秋'};
+  const SUBK={
+    '花':[[/梅花|梅萼|吹梅/g,'梅花'],[/黄花/g,'菊花（黄花）'],[/藕花|荷花|莲/g,'荷花·藕花'],[/海棠/g,'海棠'],[/花尽|落花|花自飘零/g,'落花残红'],[/卖花|花面|春花|花欲放/g,'卖花·春花']],
+    '梅':[[/梅花/g,'梅花'],[/梅萼|梅心|吹梅/g,'梅萼·笛怨']],
+    '酒':[[/淡酒/g,'淡酒'],[/把酒|酒醒|病酒|酒朋|残酒/g,'醉饮残杯']]
+  };
+  window.pickImagery=function(ch){
+    const patStr=IMGPAT[ch]||ch;
+    const mk=new RegExp(patStr,'g');
+    let subHTML='';
+    if(SUBK[ch]){
+      const subs=SUBK[ch].map(pair=>{
+        const re=pair[0], name=pair[1];
+        let n=0, hits=[];
+        WORKS.forEach(w=>{const m=w.x.match(re); if(m){n+=m.length; hits.push({id:w.id,t:w.t.split('（')[0]})}});
+        return n?{name,n,hits}:null;
+      }).filter(Boolean);
+      const total=WORKS.reduce((s,w)=>s+(w.x.match(mk)||[]).length,0);
+      let subTotal=0; subs.forEach(s=>subTotal+=s.n);
+      if(total>subTotal)subs.push({name:'其他用例',n:total-subTotal,hits:[]});
+      subHTML='<div class="sub-row"><span class="sub-t">细类</span>'+subs.map(s=>'<span class="sub-chip"><b>'+s.name+'</b> '+s.n+' 次'+(s.hits.length?'（'+s.hits.slice(0,4).map(h=>'<a href="javascript:void(0)" onclick="openPoem(\''+h.id+'\')">'+h.t+'</a>').join('、')+(s.hits.length>4?' 等':'')+'）':'')+'</span>').join('')+'</div>';
+    }
+    const rows=[];
+    WORKS.forEach(w=>{
+      const re=new RegExp(patStr,'g'), re2=new RegExp(patStr,'g');
+      const m=w.x.match(re);
+      if(!m)return;
+      const snips=[];
+      let mm;
+      while((mm=re2.exec(w.x))&&snips.length<2){
+        const s=Math.max(0,mm.index-6), e=Math.min(w.x.length,mm.index+mm[0].length+6);
+        snips.push((s>0?'…':'')+w.x.slice(s,e).replace(/\n/g,' / ').replace(new RegExp(patStr,'g'),'〖$&〗')+(e<w.x.length?'…':''));
+      }
+      rows.push({w,n:m.length,snips});
+    });
+    const totalN=rows.reduce((s,r)=>s+r.n,0);
+    document.getElementById('imagery-detail').innerHTML=
+      '<div class="img-detail"><h4>「'+ch+'」意象下钻 <small>本页收录 24 篇中 '+rows.length+' 篇 · 共 '+totalN+' 次（上方频次为校注正集 45 篇实测，口径更宽）</small></h4>'
+      +subHTML
+      +rows.map(r=>'<div class="img-row"><a href="javascript:void(0)" onclick="openPoem(\''+r.w.id+'\')">'+r.w.t.split('（')[0]+'</a><span class="n">×'+r.n+'</span><span class="itf">'+r.w.form+'</span><em>'+r.snips.map(s=>s.replace(/〖/g,'<mark style="background:#f3e3b8;color:#6b5316;padding:0 2px;border-radius:3px">').replace(/〗/g,'</mark>')).join('<br>')+'</em></div>').join('')
+      +'</div>';
+    document.querySelectorAll('.hbar[data-ch]').forEach(b=>b.classList.toggle('active',b.dataset.ch===ch));
+    const d=document.getElementById('imagery-detail');
+    if(d)d.scrollIntoView({behavior:'smooth',block:'nearest'});
+  };
+
+  // poem filters
+  const forms=['全部','词','诗','文'];
+  const ff=document.getElementById('form-filter');
+  ff.innerHTML='<span class="flabel">体裁</span>'+forms.map((p,i)=>'<button data-f="'+p+'" class="'+(i===0?'active':'')+'">'+p+'</button>').join('');
+  const stages=['全部','早年','婚后汴京','青州屏居','南渡流离','晚年'];
+  const sf=document.getElementById('stage-filter');
+  sf.innerHTML='<span class="flabel">阶段</span>'+stages.map((p,i)=>'<button data-s="'+p+'" class="'+(i===0?'active':'')+'">'+p+'</button>').join('');
+  let curF='全部',curS='全部';
+  function draw(){drawPoems(curF,curS)}
+  ff.querySelectorAll('button').forEach(b=>b.onclick=()=>{ff.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active');curF=b.dataset.f;draw();});
+  sf.querySelectorAll('button').forEach(b=>b.onclick=()=>{sf.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active');curS=b.dataset.s;draw();});
+  draw();
+
+  const eras=['全部','早年','婚后汴京','青州屏居','南渡流离','晚年'];
+  const ef=document.getElementById('era-filter');
+  ef.innerHTML=eras.map((p,i)=>'<button data-e="'+p+'" class="'+(i===0?'active':'')+'">'+p+'</button>').join('');
+  ef.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    ef.querySelectorAll('button').forEach(x=>x.classList.remove('active')); b.classList.add('active');
+    drawCities(b.dataset.e); updateMap(b.dataset.e);
+  });
+  drawCities('全部');
+  drawEmotion();
+  initMap();
+}
+function drawPoems(f,s){
+  const list=WORKS.filter(w=>(f==='全部'||w.form===f)&&(s==='全部'||w.p===s));
+  document.getElementById('poem-grid').innerHTML=list.map(w=>
+    '<article class="poem" data-id="'+w.id+'"><span class="badge">'+w.form+' · '+w.p+'</span><h3>'+w.t+'</h3><div class="meta">'+(w.yr||'')+' · '+w.pl+' · '+w.th.slice(0,3).join(' / ')+'</div><div class="excerpt">'+w.x.split('\n')[0]+'</div><div style="margin-top:10px">'+chips([w.id[0]==='W'?'S13':(w.id[0]==='P'?'S13':'S4')])+'</div></article>'
+  ).join('');
+  document.querySelectorAll('.poem').forEach(el=>el.onclick=()=>openPoem(el.dataset.id));
+}
+function openPoem(id){
+  const w=WORKS.find(x=>x.id===id);
+  const sc=w.id[0]==='E'?'S4':'S13';
+  const body=document.getElementById('modal-body');
+  body.innerHTML='<button class="close" aria-label="关闭">×</button><h3>'+w.t+'</h3><div class="meta" style="color:var(--muted);font-size:13px">'+w.form+' · '+w.p+' · '+(w.yr||'')+' · '+w.pl+'</div><div class="verse">'+w.x.replace(/\n/g,'<br>')+'</div><div class="label">出处</div><p>'+w.src+' '+chips([sc])+'</p><div class="label">电子文本核对</div><p class="mini">文本底本王仲闻《李清照集校注》——<a href="https://lfglib.cn/text/poemlib/209296.html" target="_blank" rel="noopener">流芳阁所录全文</a> · <a href="https://ctext.org/wiki.pl?if=gb&chapter=242993" target="_blank" rel="noopener">ctext 电子文本</a>（新窗口打开）</p>'+(w.ex?'<div class="label">异文与校注</div><p>'+w.ex+'</p>':'')+'<div class="label">'+(w.form==='词'?'意象':'主题')+'</div><p>'+w.th.map(t=>'<span class="chip">'+t+'</span>').join('')+'</p><div class="label">赏析</div><p>'+w.a+'</p>';
+  body.querySelector('.close').onclick=closeModal;
+  document.getElementById('modal-mask').classList.add('show');
+}
+function closeModal(){document.getElementById('modal-mask').classList.remove('show')}
+/* 数据总览篇目弹窗：存疑 14 首的疑问焦点（王仲闻按语）、误题 29 首的真实作者 */
+const QNOTE={
+'怨王孫·夢斷漏悄':'楊金本《草堂詩餘》前集卷下作無名氏詞；趙萬里、王仲聞據此列存疑。',
+'怨王孫·帝里春晚':'楊金本《草堂詩餘》同卷作秦少游詞；唐圭璋《全宋詞》仍信為李清照作，黃墨谷《重輯李清照集》亦信為李作。',
+'生查子·年年玉鏡臺':'別作朱淑真詞（《陽春白雪》卷一、《詞綜》卷二五），又作朱希真詞（《詞林萬選》卷四、《樵歌拾遺》）。',
+'醜奴兒·晚來一陣風兼雨':'別見題康與之（康伯可）作（《花草粹編》卷二）；王仲聞按「此首疑實為康與之詞」。四印齋本注「詞意膚淺，不類易安手筆」。',
+'點絳唇·蹴罷秋千':'別作蘇軾詞（楊金本《草堂詩餘》卷下）、無名氏詞（《花草粹編》卷一等），別又誤作周邦彥詞（《詞的》卷二）。',
+'浪淘沙·簾外五更風':'《續草堂詩餘》等多本以為歐陽修詞；王仲聞按「似非李清照作，亦決非歐陽修詞」，疑從楊金本《草堂詩餘》作無名氏詞為是。',
+'臨江仙·庭院深深深幾許（梅）':'《梅苑》卷九引作曾子宣妻（魏夫人）詞；題從《花草粹編》，他本俱無題。四印齋本注「此首疑亦有偽，似借前《臨江仙》橅擬為之」。',
+'殢人嬌·後亭梅開有感':'傅本《梅苑》不注撰人姓名；《花草粹編》題李詞或誤，只能存疑。題從《花草粹編》。',
+'青玉案·征鞍不見邯鄲路（送別）':'元刻《翰墨大全》後丙集引此首接於《蝶戀花·上巳召親族》後而不注撰人；《歷代詩餘》以為李作，王仲聞謂「失之」。',
+'浣溪沙·髻子傷春慵更梳':'別見《花草粹編》卷二，無撰人姓氏；《續草堂詩餘》等以為李清照作，未知何據。',
+'浣溪沙·繡面芙蓉一笑開':'四印齋本注「此尤不類，明明是淑真『月上柳梢頭，人約黃昏後』詞意」；趙萬里云「詞意淺薄，不類易安他作」。',
+'浪淘沙·素約小腰身':'《花草粹編》卷五引作趙子發詞；《草堂詩餘》續集以為李作，趙萬里謂「失之」。',
+'鷓鴣天·枝上流鶯和淚聞':'《草堂詩餘》載此詞無撰人；或以為秦觀作、或以為歐陽修作，王仲聞考「此二首既非秦、歐之作，實應存疑」。',
+'青玉案·一年春事都來幾':'或為無名氏詞；《類編草堂詩餘》誤為歐陽修作。與「枝上流鶯」一阕同出《草堂詩餘》系統，考證同上。'
+};
+const WNOTE={
+'玉燭新·溪源新臘後':'周邦彥作，見宋本《詳注周美成詞片玉集》卷七；《梅苑》誤作李清照詞。',
+'品令·零落殘紅':'曾紆作，見《樂府雅詞》卷下。',
+'春光好·看看臘盡春回':'《梅苑》無名氏作。',
+'河傳·梅影':'《梅苑》無名氏作。',
+'七娘子·清香浮動到黃昏':'《梅苑》無名氏作。',
+'憶少年·疏疏整整':'《梅苑》無名氏作。',
+'玉樓春·臘梅':'《梅苑》卷九無名氏作；《永樂大典》誤作李清照詞。',
+'柳梢春·春晚':'蔡伸作，見《友古居士詞》；《詞學筌蹄》誤作李清照詞。',
+'點絳唇·春晚':'蘇軾作，見曾慥本《東坡詞拾遺》。',
+'青玉案·春晚':'賀鑄作（《凌波不過橫塘路》），見《東山詞》卷上。',
+'如夢令·閨怨':'向鎬作，見《樂齋詞》；《續草堂詩餘》誤作李清照詞。',
+'菩薩蠻·閨情':'牛嶠作，見《花間集》卷四。',
+'生查子·元夕有懷':'歐陽修作，見《歐陽文忠公近體樂府》卷一；《詞的》誤作李清照詞。',
+'浣溪沙·春暮':'周邦彥作（《樓上晴天碧四垂》），見《片玉集》卷三。',
+'孤鸞·早梅':'無名氏作（《草堂詩餘》後集卷下）；《草堂詩餘正集》題朱希真撰，注「誤刻李」。',
+'品令·急雨驚秋曉':'《花草粹編》卷七無撰人姓名；《詞譜》誤作李清照詞。',
+'搗練子·欺萬木':'《梅苑》卷八無名氏作；李文裿輯《漱玉詞》誤作李清照詞。',
+'喜團圓·輕攢碎玉':'《梅苑》卷八無名氏作；李文裿輯《漱玉詞》誤作李清照詞。',
+'清平樂·寒溪過雪':'《梅苑》卷九無名氏作。',
+'二色宮桃·鏤玉香苞':'《梅苑》卷九無名氏作。',
+'小桃紅·後園春早':'實為晏殊《玉堂春》；《樂府雅詞》等誤題。',
+'行香子·天與秋光':'《樂府雅詞拾遺》無名氏作。',
+'泛蘭舟·霜月亭亭時節':'《梅苑》無名氏作。',
+'遠朝歸·金谷先春':'趙耆孫作。',
+'遠朝歸·新律才交':'《梅苑》無名氏作。',
+'十月梅·千林凋盡':'《梅苑》無名氏作。',
+'真珠髻·紅梅':'《梅苑》無名氏作。',
+'擊梧桐·雪葉紅凋':'《梅苑》無名氏作。',
+'沁園春·山驛蕭疏':'《梅苑》無名氏作。'
+};
+/* 数据总览篇目列表：本页未收录的篇目 → 说明弹窗（存疑者显示疑问焦点，误题者显示真实作者） */
+window.openChipInfo=function(enc){
+  const t=decodeURIComponent(enc);
+  const q=QNOTE[t], w=WNOTE[t];
+  const body=document.getElementById('modal-body');
+  let extra='';
+  if(q)extra='<div class="label">疑问焦点（王仲闻按语）</div><p>'+q+'</p>';
+  if(w)extra='<div class="label">真实作者</div><p>'+w+'</p>';
+  const cls=q?'存疑之作（王仲闻校注本卷一末附存疑 14 首之一）':(w?'误题之作（他人作品误题清照名下，校注本附误题 29 首之一）':'校注本原题（繁体）篇目');
+  body.innerHTML='<button class="close" aria-label="关闭">×</button><h3>'+t+'</h3>'
+    +'<div class="meta" style="color:var(--muted);font-size:13px">'+cls+'</div>'
+    +(q||w?extra:'<p>该篇未收录于本页「作品研读」全文栏目（本页仅收录 24 篇：词 15 · 诗 6 · 文 3）。</p>')
+    +(q?'<p class="mini" style="color:#63717b">本页正文与统计不计入此类；引用时应注明存疑与依据。</p>':'')
+    +(w?'<p class="mini" style="color:#63717b">此类不用于风格与人格判断，仅作辨伪案例。</p>':'')
+    +(!(q||w)?'<p>重名篇目已按校注本目录标注首句；全文可查王仲闻《李清照集校注》（人民文学出版社）。</p>':'')
+    +'<p>'+chips(['S13'])+'</p>'
+    +'<p class="mini">原文核对：王仲闻《李清照集校注》——<a href="https://lfglib.cn/text/poemlib/209296.html" target="_blank" rel="noopener">流芳阁所录全文</a> · <a href="https://ctext.org/wiki.pl?if=gb&chapter=242993" target="_blank" rel="noopener">ctext 电子文本</a>（新窗口打开）。</p>';
+  body.querySelector('.close').onclick=closeModal;
+  document.getElementById('modal-mask').classList.add('show');
+};
+document.getElementById('modal-mask').onclick=e=>{if(e.target.id==='modal-mask')closeModal()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+let map=null, markerLayer=null, polyLayer=null, arrowLayer=null, dotLayer=null;
+let mapState={era:'全部', traveled:-1, anim:{playing:false,timer:null}};
+function pinSVG(fill){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="34" height="44" viewBox="0 0 32 42"><path d="M16 1C7.7 1 1 7.7 1 16c0 11 15 25 15 25s15-14 15-25C31 7.7 24.3 1 16 1z" fill="'+fill+'" stroke="#fafcf9" stroke-width="1.5"/><circle cx="16" cy="16" r="6" fill="#fafcf9"/></svg>');}
+function tipHTML(p,idx){
+  const works=p.w.map(id=>{const w=WORKS.find(x=>x.id===id);return w?'《'+w.t.split('（')[0]+'》':''}).join('、');
+  return '<button class="tip-close" title="关闭">×</button>'
+    +'<h4>'+(idx>=0?'第 '+(idx+1)+' 站 · ':'')+p.n+'</h4>'
+    +'<div class="tip-sub">'+p.p+' · '+p.era+'</div>'
+    +'<div style="font-size:12.5px;line-height:1.8">相关作品：'+works+'</div>'
+    +'<div class="tip-note">'+p.note+'</div>';
+}
+/* 自定义弹窗：TMap.DOMOverlay（DOM 完全自控，文本自然换行，无需 InfoWindow） */
+let mapTip=null, MapTipClass=null, tipContent='';
+function openTip(p,idx){
+  if(!map||!MapTipClass)return;
+  closeTip();
+  tipContent=tipHTML(p,idx); // createDOM 在 super() 内即被调用，内容须经外层变量传入
+  mapTip=new MapTipClass({map:map,position:new TMap.LatLng(p.lat,p.lng)});
+  if(mapTip.updateDOM)mapTip.updateDOM(); // 基类首次 update 早于 position 赋值，手动补一次
+}
+function closeTip(){if(mapTip){if(mapTip.dom)mapTip.dom.remove();mapTip.setMap(null);mapTip=null;}}
+function curList(){return PLACES.filter(p=>mapState.era==='全部'||p.era===mapState.era);}
+function setPins(list,activeIdx){
+  markerLayer.setGeometries(list.map((p,i)=>({id:p.n,styleId:i===activeIdx?'pinOn':'pin',position:new TMap.LatLng(p.lat,p.lng)})));
+}
+function bearingDeg(a,b){ // 两点间航向角（0=正北，顺时针）
+  const rad=Math.PI/180, la1=a.lat*rad, la2=b.lat*rad, dLng=(b.lng-a.lng)*rad;
+  const y=Math.sin(dLng)*Math.cos(la2), x=Math.cos(la1)*Math.sin(la2)-Math.sin(la1)*Math.cos(la2)*Math.cos(dLng);
+  return (Math.atan2(y,x)*180/Math.PI+360)%360;
+}
+function arrowGeos(list,upto){ // upto:-1=全部段；n=仅已走过的前n段
+  const g=[];
+  const last=upto===-1?list.length-1:upto;
+  for(let i=0;i<last;i++){
+    const a=list[i], b=list[i+1];
+    const idx=Math.round(bearingDeg(a,b)/22.5)%16;
+    g.push({id:'arr'+i,styleId:'arrow'+idx,position:new TMap.LatLng((a.lat+b.lat)/2,(a.lng+b.lng)/2)});
+  }
+  return g;
+}
+function renderRoute(list,upto){
+  if(!polyLayer)return;
+  const pts=list.map(p=>new TMap.LatLng(p.lat,p.lng));
+  const geos=[];
+  if(pts.length>1){
+    geos.push({id:'routebase',styleId:'routebase',paths:pts});
+    geos.push({id:'route',styleId:'route',paths:pts});
+    if(upto>=1)geos.push({id:'traveled',styleId:'traveled',paths:pts.slice(0,upto+1)});
+  }
+  polyLayer.setGeometries(geos);
+  if(arrowLayer)arrowLayer.setGeometries(arrowGeos(list,upto));
+}
+function stopAnim(){
+  if(mapState.anim.timer){clearInterval(mapState.anim.timer);mapState.anim.timer=null;}
+  mapState.anim.playing=false;
+  const b=document.getElementById('play-route');
+  if(b)b.textContent='▶ 播放一生行踪';
+}
+function highlightCard(name){
+  document.querySelectorAll('.city').forEach(c=>{
+    const on=c.dataset.n===name;
+    c.classList.toggle('active',on);
+    if(on)c.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+}
+function focusPlace(name){
+  if(!map||mapState.anim.playing)return;
+  const list=curList();
+  const idx=list.findIndex(p=>p.n===name);
+  if(idx<0)return;
+  mapState.traveled=idx;
+  setPins(list,idx);
+  renderRoute(list,idx);
+  const p=list[idx];
+  openTip(p,idx);
+  map.panTo(new TMap.LatLng(p.lat,p.lng));
+  highlightCard(name);
+}
+function playRoute(){
+  if(!map)return;
+  if(mapState.anim.playing){ // 再点一次 = 停止，恢复静态全景
+    stopAnim();
+    const list=curList();
+    mapState.traveled=-1;
+    setPins(list,-1); renderRoute(list,-1); closeTip(); highlightCard('');
+    return;
+  }
+  stopAnim();
+  const list=curList();
+  if(list.length<2)return;
+  mapState.anim.playing=true;
+  document.getElementById('play-route').textContent='■ 停止播放';
+  markerLayer.setGeometries([]); polyLayer.setGeometries([]); if(arrowLayer)arrowLayer.setGeometries([]); closeTip(); highlightCard('');
+  dotLayer.setGeometries([{id:'dot',styleId:'dot',position:new TMap.LatLng(list[0].lat,list[0].lng)}]);
+  const STEPS=26, gap=110; // 每段动画步数与到站停顿(ms)
+  let seg=0, t=0, arrived=[];
+  arrived.push(list[0]);
+  mapState.anim.timer=setInterval(()=>{
+    if(seg>=list.length-1){ // 结束：恢复全景静态
+      stopAnim();
+      mapState.traveled=-1;
+      dotLayer.setGeometries([]);
+      setPins(list,-1); renderRoute(list,-1);
+      return;
+    }
+    const a=list[seg], b=list[seg+1];
+    t+=1/STEPS;
+    const lat=a.lat+(b.lat-a.lat)*Math.min(t,1), lng=a.lng+(b.lng-a.lng)*Math.min(t,1);
+    dotLayer.updateGeometries([{id:'dot',styleId:'dot',position:new TMap.LatLng(lat,lng)}]);
+    const partial=arrived.map(p=>new TMap.LatLng(p.lat,p.lng)).concat([new TMap.LatLng(lat,lng)]);
+    polyLayer.setGeometries([
+      {id:'routebase',styleId:'routebase',paths:partial},
+      {id:'route',styleId:'route',paths:partial}
+    ]);
+    if(t>=1){ // 到站
+      arrived.push(b);
+      setPins(list,arrived.length-1===list.length-1?-1:arrived.length-1);
+      if(arrowLayer)arrowLayer.setGeometries(arrowGeos(list,arrived.length-1));
+      openTip(b,arrived.length-1);
+      highlightCard(b.n);
+      seg++; t=0;
+      if(seg>=list.length-1){setTimeout(()=>{if(!mapState.anim.playing)return;},10);} // 下一tick自然收尾
+    }
+  },40);
+}
+function initMap(){
+  const el=document.getElementById('map');
+  if(typeof TMap==='undefined'){document.getElementById('map-fallback').style.display='block';el.style.display='none';return;}
+  try{
+    map=new TMap.Map(el,{zoom:5,center:new TMap.LatLng(33.5,115.5)});
+    markerLayer=new TMap.MultiMarker({map:map,styles:{
+      pin:new TMap.MarkerStyle({width:34,height:44,anchor:{x:17,y:44},src:pinSVG('#2f5568')}),
+      pinOn:new TMap.MarkerStyle({width:38,height:49,anchor:{x:19,y:49},src:pinSVG('#a04a3a')})
+    },geometries:[]});
+    polyLayer=new TMap.MultiPolyline({map:map,styles:{
+      routebase:new TMap.PolylineStyle({color:'#fafcf9',width:4,lineCap:'round'}),
+      route:new TMap.PolylineStyle({color:'#a07d2c',width:2.5,dashArray:[7,6],lineCap:'round',borderColor:'#8a6a24',borderWidth:0.5}),
+      traveled:new TMap.PolylineStyle({color:'#a04a3a',width:3.5,lineCap:'round',borderColor:'#fafcf9',borderWidth:1})
+    },geometries:[]});
+    const arrowStyles={};
+    for(let r=0;r<16;r++){
+      arrowStyles['arrow'+r]=new TMap.MarkerStyle({width:16,height:16,anchor:{x:8,y:8},src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><g transform="rotate('+r*22.5+' 8 8)"><path d="M8 1.5 L12.5 13 L8 10.2 L3.5 13 Z" fill="#a07d2c" stroke="#fafcf9" stroke-width="1"/></g></svg>')});
+    }
+    arrowLayer=new TMap.MultiMarker({map:map,geometries:[],styles:arrowStyles});
+    dotLayer=new TMap.MultiMarker({map:map,geometries:[],styles:{dot:new TMap.MarkerStyle({width:20,height:20,anchor:{x:10,y:10},src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><circle cx="10" cy="10" r="7" fill="#a07d2c" stroke="#fafcf9" stroke-width="3"/></svg>')})}});
+    MapTipClass=class extends TMap.DOMOverlay{
+      constructor(opts){super(opts);this.position=opts&&opts.position;}
+      createDOM(){ // 当前版本 GLJS：构造时调用 createDOM 建元素，setMap 后挂入图层
+        this.dom=document.createElement('div');
+        this.dom.className='map-tip';
+        this.dom.innerHTML=tipContent;
+        const btn=this.dom.querySelector('.tip-close');
+        if(btn)btn.addEventListener('click',()=>closeTip());
+        return this.dom;
+      }
+      onDestroy(){if(this.dom){this.dom.remove();this.dom=null;}}
+      updateDOM(){
+        if(!this.dom||!this.position||!this.map)return;
+        const px=this.map.projectToContainer(this.position);
+        if(!px)return;
+        const half=this.dom.offsetWidth/2||170;
+        let left=px.getX()-half;
+        const maxX=this.map.getContainer().clientWidth-this.dom.offsetWidth-4;
+        left=Math.max(4,Math.min(left,Math.max(4,maxX)));
+        let top=px.getY()-42-this.dom.offsetHeight-14;
+        if(top<6)top=px.getY()+30; // 贴近地图顶部时翻转到标记点下方
+        this.dom.style.left=left+'px';
+        this.dom.style.top=top+'px';
+      }
+    };
+    markerLayer.on('click',evt=>focusPlace(evt.geometry.id));
+    updateMap('全部');
+  }catch(err){document.getElementById('map-fallback').style.display='block';el.style.display='none';}
+}
+function updateMap(era){
+  if(!markerLayer)return;
+  stopAnim();
+  mapState.era=era; mapState.traveled=-1;
+  const list=curList();
+  setPins(list,-1);
+  renderRoute(list,-1);
+  closeTip();
+}
+function drawCities(era){
+  const list=PLACES.filter(p=>era==='全部'||p.era===era);
+  document.getElementById('city-list').innerHTML=list.map((p,i)=>{
+    const works=p.w.map(id=>{const w=WORKS.find(x=>x.id===id);return w?w.t.split('（')[0]:''}).join('、');
+    return '<div class="city" data-n="'+p.n+'" onclick="focusPlace(\''+p.n+'\')"><b><span style="display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#a07d2c;color:#fafcf9;font-size:12px;margin-right:7px;vertical-align:-3px">'+(i+1)+'</span>'+p.n+'</b><span class="era">'+p.era+'</span><p>'+p.p+'：'+works+'</p><p>'+p.note+'</p><div>'+chips(p.s)+'</div></div>';
+  }).join('');
+}
+const tip=document.getElementById('tip');
+function showTip(html,x,y){tip.innerHTML=html;tip.style.display='block';tip.style.left=(x+14)+'px';tip.style.top=(y+14)+'px'}
+function hideTip(){tip.style.display='none'}
+function drawEmotion(){
+  const line=document.getElementById('emotion-line');
+  const order={'早年':0,'婚后汴京':1,'青州屏居':2,'南渡流离':3,'晚年':4};
+  const pts=WORKS.filter(w=>w.e);
+  const W=560,H=360,L=54,R=24,T=28,B=48;
+  let s='<line x1="'+L+'" y1="'+(H-B)+'" x2="'+(W-R)+'" y2="'+(H-B)+'" stroke="rgba(47,85,104,.35)"/>';
+  s+='<line x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+(H-B)+'" stroke="rgba(47,85,104,.35)"/>';
+  [0,.25,.5,.75,1].forEach(v=>{const y=H-B-v*(H-B-T);s+='<line x1="'+L+'" y1="'+y+'" x2="'+(W-R)+'" y2="'+y+'" stroke="rgba(47,85,104,.10)" stroke-dasharray="3 4"/><text x="'+(L-10)+'" y="'+(y+4)+'" text-anchor="end" font-size="11" fill="#63717b">'+v.toFixed(2)+'</text>'});
+  ['早年','婚后汴京','青州屏居','南渡流离','晚年'].forEach((p,i)=>{const x=L+i*(W-L-R)/4;s+='<text x="'+x+'" y="'+(H-B+24)+'" text-anchor="middle" font-size="12" fill="#63717b">'+p+'</text>'});
+  pts.forEach(w=>{
+    const x0=L+order[w.p]*(W-L-R)/4 + ((w.id.charCodeAt(1)+w.id.charCodeAt(w.id.length-1))%5-2)*14;
+    const y0=H-B-w.e.sorrow*(H-B-T);
+    const color=w.e.national>.6?'#a07d2c':(w.e.longing>.7?'#45705f':'#2f5568');
+    const r=4+w.e.national*9;
+    const x=Math.max(L+r+2,Math.min(W-R-r-2,x0));
+    const y=Math.max(T+r+2,Math.min(H-B-r-2,y0));
+    s+='<circle class="pt" data-t="'+w.t.split('（')[0]+'" data-d="愁痛 '+w.e.sorrow.toFixed(2)+' · 家国 '+w.e.national.toFixed(2)+' · '+w.p+'" cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+color+'" fill-opacity=".82" stroke="#fafcf9" stroke-width="1.5" style="cursor:pointer"/>';
+  });
+  s+='<text x="'+(W-R)+'" y="'+(T-8)+'" text-anchor="end" font-size="11" fill="#63717b">● 黛＝愁痛为主　● 绿＝相思为主　● 金＝家国维度高</text>';
+  line.innerHTML=s;
+
+  const radar=document.getElementById('emotion-radar');
+  const axes=[{k:'joy',n:'闲适'},{k:'longing',n:'相思'},{k:'sorrow',n:'愁痛'},{k:'national',n:'家国'}];
+  const avg={}; axes.forEach(a=>avg[a.k]=pts.reduce((sum,w)=>sum+w.e[a.k],0)/pts.length);
+  const cx=250,cy=180,rad=112;
+  function pos(i,v){const ang=-Math.PI/2+i*Math.PI/2;return [cx+Math.cos(ang)*rad*v,cy+Math.sin(ang)*rad*v]}
+  let r='';
+  [.25,.5,.75,1].forEach(v=>{const p2=axes.map((a,i)=>pos(i,v).join(',')).join(' ');r+='<polygon points="'+p2+'" fill="none" stroke="rgba(47,85,104,.16)" stroke-width="1"/>'});
+  axes.forEach((a,i)=>{const [x,y]=pos(i,1);r+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="rgba(47,85,104,.22)"/>';const [lx,ly]=pos(i,1.18);r+='<text x="'+lx+'" y="'+ly+'" text-anchor="middle" font-size="13" fill="#22313c">'+a.n+'</text>';});
+  const p3=axes.map((a,i)=>pos(i,avg[a.k]).join(',')).join(' ');
+  r+='<polygon points="'+p3+'" fill="rgba(47,85,104,.20)" stroke="#2f5568" stroke-width="2"/>';
+  pts.forEach(w=>{
+    const i=axes.findIndex(a=>Math.max(...Object.values(w.e))===w.e[a.k]);
+    const v=Math.max(...Object.values(w.e)); const [x,y]=pos(i,v*.92);
+    r+='<circle class="pt" data-t="'+w.t.split('（')[0]+'" data-d="'+axes[i].n+' '+v.toFixed(2)+' · '+w.p+'" cx="'+x+'" cy="'+y+'" r="4" fill="#45705f" fill-opacity=".75" style="cursor:pointer"/>';
+  });
+  r+='<text x="250" y="338" text-anchor="middle" font-size="11" fill="#63717b">数值为解释性标注，用于课堂讨论，非古籍原始数据；文《词论》无情感标注，未计入</text>';
+  radar.innerHTML=r;
+  document.querySelectorAll('.pt').forEach(p=>{
+    p.onmousemove=e=>showTip('<b>'+p.dataset.t+'</b><br>'+p.dataset.d,e.clientX,e.clientY);
+    p.onmouseleave=hideTip;
+  });
+}
+render();
+</script>
+</body>
+</html>
